@@ -1,0 +1,897 @@
+college,location,recommended_course,min_rank,max_rank,cutoff_oc,cutoff_ews,cutoff_bc,cutoff_sc,cutoff_st,placement_rate,avg_package_lpa,highest_package_lpa
+Jayamukhi Institute of Technological Sciences,warangal,Computer Science,33090,61004,61004,69418,108346,140000,140000,49.2,4.2,21.1
+Jayamukhi Institute of Technological Sciences,warangal,Artificial Intelligence,30856,48678,48678,52846,74150,140000,140000,59.8,4.4,13.3
+Jayamukhi Institute of Technological Sciences,warangal,Data Science,30779,61158,61158,68646,84795,140000,140000,51.8,2.8,10.8
+Jayamukhi Institute of Technological Sciences,warangal,Electronics and Communication,55266,77221,77221,83544,112278,140000,140000,46.7,2.1,5.0
+Jayamukhi Institute of Technological Sciences,warangal,Electrical and Electronics,156261,130000,130000,146636,140000,140000,140000,54.1,2.2,9.3
+Jayamukhi Institute of Technological Sciences,warangal,Mechanical Engineering,156332,130000,130000,146902,140000,140000,140000,45.0,2.6,7.3
+Jayamukhi Institute of Technological Sciences,warangal,Civil Engineering,103368,130000,130000,143435,140000,140000,140000,38.2,2.0,7.3
+VNR Vignana Jyothi Institute of Engineering and Technology,Medchal-Malkajgiri,Computer Science,22226,54454,54454,59201,84297,140000,140000,56.4,4.6,17.1
+VNR Vignana Jyothi Institute of Engineering and Technology,Medchal-Malkajgiri,Artificial Intelligence,34283,52169,52169,59558,87029,140000,140000,55.6,5.4,14.8
+VNR Vignana Jyothi Institute of Engineering and Technology,Medchal-Malkajgiri,Data Science,26311,54225,54225,61718,83303,140000,140000,53.3,2.3,7.1
+VNR Vignana Jyothi Institute of Engineering and Technology,Medchal-Malkajgiri,Electronics and Communication,41562,81010,81010,90077,124870,140000,140000,41.4,2.9,10.5
+VNR Vignana Jyothi Institute of Engineering and Technology,Medchal-Malkajgiri,Electrical and Electronics,106995,130000,130000,145733,140000,140000,140000,34.6,2.6,10.2
+VNR Vignana Jyothi Institute of Engineering and Technology,Medchal-Malkajgiri,Mechanical Engineering,135358,130000,130000,138850,140000,140000,140000,48.7,2.9,6.8
+VNR Vignana Jyothi Institute of Engineering and Technology,Medchal-Malkajgiri,Civil Engineering,136225,130000,130000,145613,140000,140000,140000,52.1,2.0,9.4
+Mahatma Gandhi Institute of Technology,Rangareddy,Computer Science,5598,8526,8526,9301,14494,21980,28927,77.2,6.7,19.5
+Mahatma Gandhi Institute of Technology,Rangareddy,Artificial Intelligence,5640,12682,12682,14055,21370,31777,48365,81.2,6.5,21.0
+Mahatma Gandhi Institute of Technology,Rangareddy,Data Science,5086,10401,10401,11670,17356,31649,34535,77.3,6.1,25.6
+Mahatma Gandhi Institute of Technology,Rangareddy,Electronics and Communication,9897,21242,21242,22880,34562,60870,80896,66.5,3.7,16.6
+Mahatma Gandhi Institute of Technology,Rangareddy,Electrical and Electronics,26746,35635,35635,38548,47491,117366,137985,64.3,3.2,15.7
+Mahatma Gandhi Institute of Technology,Rangareddy,Mechanical Engineering,25138,28051,28051,31699,36866,77435,103750,66.0,4.1,20.4
+Mahatma Gandhi Institute of Technology,Rangareddy,Civil Engineering,14363,18682,18682,21345,26279,63322,77143,73.1,4.8,14.8
+Ellenki College of Engineering and Technology,Rangareddy,Computer Science,28713,51698,51698,57544,82040,131119,140000,58.4,5.2,10.5
+Ellenki College of Engineering and Technology,Rangareddy,Artificial Intelligence,26232,69094,69094,73501,121511,140000,140000,46.1,4.2,18.4
+Ellenki College of Engineering and Technology,Rangareddy,Data Science,41265,83419,83419,92677,129256,140000,140000,39.1,2.8,13.4
+Ellenki College of Engineering and Technology,Rangareddy,Electronics and Communication,68545,100418,100418,107455,140000,140000,140000,49.2,2.1,9.9
+Ellenki College of Engineering and Technology,Rangareddy,Electrical and Electronics,92031,109782,109782,119628,140000,140000,140000,42.3,2.9,10.6
+Ellenki College of Engineering and Technology,Rangareddy,Mechanical Engineering,115857,130000,130000,149470,140000,140000,140000,41.6,2.7,9.5
+Ellenki College of Engineering and Technology,Rangareddy,Civil Engineering,109213,130000,130000,137916,140000,140000,140000,47.0,2.8,13.3
+Rajiv Gandhi University of Knowledge Technologies,Nirmal,Computer Science,1247,3013,3013,3454,5216,8153,12644,99.0,9.9,30.7
+Rajiv Gandhi University of Knowledge Technologies,Nirmal,Artificial Intelligence,856,2055,2055,2274,3296,6358,7030,90.9,10.5,46.8
+Rajiv Gandhi University of Knowledge Technologies,Nirmal,Data Science,1190,3479,3479,3823,5728,10344,14240,81.9,7.2,14.9
+Rajiv Gandhi University of Knowledge Technologies,Nirmal,Electronics and Communication,2925,4504,4504,5117,7196,13488,14267,77.3,6.5,16.6
+Rajiv Gandhi University of Knowledge Technologies,Nirmal,Electrical and Electronics,3722,5799,5799,6241,9120,15831,24258,80.7,7.0,20.5
+Rajiv Gandhi University of Knowledge Technologies,Nirmal,Mechanical Engineering,5641,6980,6980,7686,11683,23867,24853,79.1,6.9,25.3
+Rajiv Gandhi University of Knowledge Technologies,Nirmal,Civil Engineering,3762,6306,6306,6727,10094,18380,28145,82.5,8.6,25.8
+Vignana Bharathi Institute of Technology,Medchal-Malkajgiri,Computer Science,8342,10502,10502,11494,14052,32171,35425,83.3,6.3,24.8
+Vignana Bharathi Institute of Technology,Medchal-Malkajgiri,Artificial Intelligence,7359,12062,12062,12786,20333,37706,48133,71.5,5.8,14.3
+Vignana Bharathi Institute of Technology,Medchal-Malkajgiri,Data Science,14990,26094,26094,27742,37315,68875,89192,60.4,3.7,17.3
+Vignana Bharathi Institute of Technology,Medchal-Malkajgiri,Electronics and Communication,6654,21647,21647,24118,34089,71317,77528,71.4,4.7,10.3
+Vignana Bharathi Institute of Technology,Medchal-Malkajgiri,Electrical and Electronics,30115,44921,44921,48990,70082,131209,140000,57.2,4.4,21.1
+Vignana Bharathi Institute of Technology,Medchal-Malkajgiri,Mechanical Engineering,40488,42988,42988,49121,58223,123674,140000,67.3,4.2,8.8
+Vignana Bharathi Institute of Technology,Medchal-Malkajgiri,Civil Engineering,21596,31027,31027,33849,40779,102559,125098,63.8,3.3,12.1
+Geethanjali College of Engineering and Technology,Medchal-Malkajgiri,Computer Science,35437,56667,56667,60875,97679,140000,140000,63.8,4.4,15.0
+Geethanjali College of Engineering and Technology,Medchal-Malkajgiri,Artificial Intelligence,20416,55633,55633,59855,74038,140000,140000,59.7,5.0,17.7
+Geethanjali College of Engineering and Technology,Medchal-Malkajgiri,Data Science,34203,79066,79066,85632,132047,140000,140000,54.5,2.1,10.5
+Geethanjali College of Engineering and Technology,Medchal-Malkajgiri,Electronics and Communication,50374,86338,86338,91557,135428,140000,140000,31.4,2.5,11.0
+Geethanjali College of Engineering and Technology,Medchal-Malkajgiri,Electrical and Electronics,125260,130000,130000,139997,140000,140000,140000,46.1,2.0,6.6
+Geethanjali College of Engineering and Technology,Medchal-Malkajgiri,Mechanical Engineering,166905,130000,130000,141199,140000,140000,140000,53.8,2.3,6.0
+Geethanjali College of Engineering and Technology,Medchal-Malkajgiri,Civil Engineering,92668,110700,110700,126046,140000,140000,140000,48.5,2.8,11.7
+Vignan Institute of management and technology For Women,Medchal-Malkajgiri,Computer Science,34257,63582,63582,68602,88400,140000,140000,63.4,4.7,16.8
+Vignan Institute of management and technology For Women,Medchal-Malkajgiri,Artificial Intelligence,36007,71181,71181,79412,115541,140000,140000,67.3,4.6,18.6
+Vignan Institute of management and technology For Women,Medchal-Malkajgiri,Data Science,50173,68418,68418,77161,121918,140000,140000,54.4,2.6,9.4
+Vignan Institute of management and technology For Women,Medchal-Malkajgiri,Electronics and Communication,54387,83188,83188,94644,136867,140000,140000,54.8,2.0,9.8
+Vignan Institute of management and technology For Women,Medchal-Malkajgiri,Electrical and Electronics,129894,130000,130000,137841,140000,140000,140000,32.7,2.6,9.5
+Vignan Institute of management and technology For Women,Medchal-Malkajgiri,Mechanical Engineering,153091,130000,130000,148090,140000,140000,140000,44.8,2.4,5.5
+Vignan Institute of management and technology For Women,Medchal-Malkajgiri,Civil Engineering,126279,130000,130000,137845,140000,140000,140000,39.5,2.0,9.3
+Samskruti college of Engineering and Technology,Medchal-Malkajgiri,Computer Science,27349,52579,52579,57925,77045,140000,140000,51.8,4.4,12.2
+Samskruti college of Engineering and Technology,Medchal-Malkajgiri,Artificial Intelligence,23009,49741,49741,54266,67455,140000,140000,47.4,4.1,17.4
+Samskruti college of Engineering and Technology,Medchal-Malkajgiri,Data Science,50886,88669,88669,96848,130171,140000,140000,50.8,2.4,11.6
+Samskruti college of Engineering and Technology,Medchal-Malkajgiri,Electronics and Communication,65457,96956,96956,106863,140000,140000,140000,41.7,2.0,9.0
+Samskruti college of Engineering and Technology,Medchal-Malkajgiri,Electrical and Electronics,110002,130000,130000,144819,140000,140000,140000,53.6,2.0,7.2
+Samskruti college of Engineering and Technology,Medchal-Malkajgiri,Mechanical Engineering,170071,130000,130000,149414,140000,140000,140000,53.6,2.0,8.8
+Samskruti college of Engineering and Technology,Medchal-Malkajgiri,Civil Engineering,94039,113451,113451,129098,140000,140000,140000,38.7,2.0,4.6
+Princeton Institute of engineering and technology,Medchal-Malkajgiri,Computer Science,37596,74401,74401,81478,107431,140000,140000,57.5,5.5,25.7
+Princeton Institute of engineering and technology,Medchal-Malkajgiri,Artificial Intelligence,25716,49914,49914,55994,79020,140000,140000,51.7,5.4,16.0
+Princeton Institute of engineering and technology,Medchal-Malkajgiri,Data Science,37997,57545,57545,61953,84897,140000,140000,34.5,2.0,5.4
+Princeton Institute of engineering and technology,Medchal-Malkajgiri,Electronics and Communication,40488,59019,59019,65338,89419,140000,140000,39.9,2.9,12.7
+Princeton Institute of engineering and technology,Medchal-Malkajgiri,Electrical and Electronics,159017,130000,130000,143472,140000,140000,140000,52.7,2.0,5.1
+Princeton Institute of engineering and technology,Medchal-Malkajgiri,Mechanical Engineering,108825,130000,130000,144209,140000,140000,140000,35.7,2.0,8.8
+Princeton Institute of engineering and technology,Medchal-Malkajgiri,Civil Engineering,103780,130000,130000,144489,140000,140000,140000,54.8,2.1,4.3
+Vignana Bharathi Institute of technology,Medchal-Malkajgiri,Computer Science,5192,11558,11558,12444,15858,35884,40242,83.7,5.9,23.3
+Vignana Bharathi Institute of technology,Medchal-Malkajgiri,Artificial Intelligence,4036,12851,12851,14655,19431,35829,43600,94.7,7.7,21.0
+Vignana Bharathi Institute of technology,Medchal-Malkajgiri,Data Science,9859,13451,13451,15292,21943,44288,56471,69.0,3.1,7.4
+Vignana Bharathi Institute of technology,Medchal-Malkajgiri,Electronics and Communication,10961,17148,17148,18264,24005,50456,76888,57.9,3.8,9.0
+Vignana Bharathi Institute of technology,Medchal-Malkajgiri,Electrical and Electronics,10515,20860,20860,22235,34869,53600,93334,72.9,5.3,26.1
+Vignana Bharathi Institute of technology,Medchal-Malkajgiri,Mechanical Engineering,38513,43860,43860,48430,67920,133843,140000,64.3,3.4,11.7
+Vignana Bharathi Institute of technology,Medchal-Malkajgiri,Civil Engineering,47688,58336,58336,62634,81085,140000,140000,58.0,3.4,13.2
+Nalla Malla Reddy Engineering College,Medchal-Malkajgiri,Computer Science,31486,53689,53689,59274,71117,140000,140000,46.7,4.4,11.0
+Nalla Malla Reddy Engineering College,Medchal-Malkajgiri,Artificial Intelligence,20961,38206,38206,41793,50045,101063,140000,49.3,4.5,11.2
+Nalla Malla Reddy Engineering College,Medchal-Malkajgiri,Data Science,53583,97744,97744,107117,140000,140000,140000,43.7,2.0,7.2
+Nalla Malla Reddy Engineering College,Medchal-Malkajgiri,Electronics and Communication,44044,66989,66989,71242,89809,140000,140000,51.6,2.8,8.7
+Nalla Malla Reddy Engineering College,Medchal-Malkajgiri,Electrical and Electronics,104422,130000,130000,142666,140000,140000,140000,34.8,2.4,5.9
+Nalla Malla Reddy Engineering College,Medchal-Malkajgiri,Mechanical Engineering,96146,130000,130000,143608,140000,140000,140000,41.6,2.9,6.4
+Nalla Malla Reddy Engineering College,Medchal-Malkajgiri,Civil Engineering,141235,130000,130000,141762,140000,140000,140000,35.4,2.6,9.6
+Megha Institute of Engineering and Technology for Women,Medchal-Malkajgiri,Computer Science,28834,47774,47774,51710,69192,140000,140000,69.5,4.4,12.6
+Megha Institute of Engineering and Technology for Women,Medchal-Malkajgiri,Artificial Intelligence,23253,56607,56607,60043,92669,140000,140000,47.8,4.7,19.9
+Megha Institute of Engineering and Technology for Women,Medchal-Malkajgiri,Data Science,44085,78293,78293,85423,124456,140000,140000,35.5,2.8,7.7
+Megha Institute of Engineering and Technology for Women,Medchal-Malkajgiri,Electronics and Communication,76998,95302,95302,108920,134274,140000,140000,36.2,2.8,11.6
+Megha Institute of Engineering and Technology for Women,Medchal-Malkajgiri,Electrical and Electronics,102117,117347,117347,134655,140000,140000,140000,53.6,2.0,4.9
+Megha Institute of Engineering and Technology for Women,Medchal-Malkajgiri,Mechanical Engineering,146042,130000,130000,147425,140000,140000,140000,42.7,2.0,8.5
+Megha Institute of Engineering and Technology for Women,Medchal-Malkajgiri,Civil Engineering,129222,130000,130000,139207,140000,140000,140000,49.5,2.1,6.5
+Indian Institute of Technology,Sangareddy,Computer Science,7979,20132,20132,22283,31162,51379,67211,83.2,6.7,21.4
+Indian Institute of Technology,Sangareddy,Artificial Intelligence,3399,13955,13955,14766,22088,35075,49128,94.2,7.3,33.0
+Indian Institute of Technology,Sangareddy,Data Science,3315,9844,9844,10464,15923,33668,33335,71.6,4.8,23.6
+Indian Institute of Technology,Sangareddy,Electronics and Communication,15819,20086,20086,23074,30569,56450,84325,62.4,3.6,7.4
+Indian Institute of Technology,Sangareddy,Electrical and Electronics,44021,58292,58292,62296,86281,140000,140000,59.5,3.5,16.9
+Indian Institute of Technology,Sangareddy,Mechanical Engineering,9543,18750,18750,20722,32919,51437,80998,76.4,6.5,31.7
+Indian Institute of Technology,Sangareddy,Civil Engineering,40133,50821,50821,55516,67145,133674,140000,60.2,3.6,14.7
+International Institute of Information Technology,Ranga Reddy,Computer Science,33575,64228,64228,73025,107363,140000,140000,54.6,5.5,17.2
+International Institute of Information Technology,Ranga Reddy,Artificial Intelligence,28889,55621,55621,60955,88961,140000,140000,48.0,4.5,15.7
+International Institute of Information Technology,Ranga Reddy,Data Science,28554,70803,70803,76447,124173,140000,140000,46.7,2.9,10.9
+International Institute of Information Technology,Ranga Reddy,Electronics and Communication,76243,113992,113992,121303,140000,140000,140000,52.3,2.9,11.4
+International Institute of Information Technology,Ranga Reddy,Electrical and Electronics,165558,130000,130000,142172,140000,140000,140000,46.6,2.9,5.7
+International Institute of Information Technology,Ranga Reddy,Mechanical Engineering,92036,130000,130000,145586,140000,140000,140000,46.5,2.0,6.9
+International Institute of Information Technology,Ranga Reddy,Civil Engineering,169381,130000,130000,145446,140000,140000,140000,53.9,2.8,12.1
+Jawaharlal Nehru Technological University,Medchal–Malkajgiri,Computer Science,1537,4078,4078,4452,6819,12639,13879,98.9,9.5,27.3
+Jawaharlal Nehru Technological University,Medchal–Malkajgiri,Artificial Intelligence,1113,3583,3583,3978,5130,11310,13267,95.8,9.7,28.7
+Jawaharlal Nehru Technological University,Medchal–Malkajgiri,Data Science,1919,4831,4831,5080,6551,15447,21328,76.5,6.5,29.0
+Jawaharlal Nehru Technological University,Medchal–Malkajgiri,Electronics and Communication,1724,4486,4486,5045,7204,12120,16830,75.1,6.0,24.6
+Jawaharlal Nehru Technological University,Medchal–Malkajgiri,Electrical and Electronics,4969,7709,7709,8733,13207,20726,28519,78.8,8.1,16.8
+Jawaharlal Nehru Technological University,Medchal–Malkajgiri,Mechanical Engineering,2645,5033,5033,5515,7714,15001,21334,76.6,7.9,17.6
+Jawaharlal Nehru Technological University,Medchal–Malkajgiri,Civil Engineering,4996,6209,6209,7082,11049,16398,23873,83.7,7.7,26.3
+National Institute of Technology,Warangal(Urban),Computer Science,2032,5908,5908,6204,9454,20525,21179,86.2,6.5,26.6
+National Institute of Technology,Warangal(Urban),Artificial Intelligence,5916,20141,20141,21461,26371,53346,74642,80.6,6.3,19.9
+National Institute of Technology,Warangal(Urban),Data Science,3635,5950,5950,6512,8457,14995,22444,79.8,4.7,16.2
+National Institute of Technology,Warangal(Urban),Electronics and Communication,13621,26298,26298,29429,41796,89243,82133,65.0,3.2,7.6
+National Institute of Technology,Warangal(Urban),Electrical and Electronics,30433,43573,43573,48630,64612,118880,140000,66.2,3.3,10.8
+National Institute of Technology,Warangal(Urban),Mechanical Engineering,9389,12355,12355,13993,18683,33654,48216,76.7,5.0,14.4
+National Institute of Technology,Warangal(Urban),Civil Engineering,22881,36003,36003,40927,63771,109156,118623,56.2,4.5,16.9
+Kakatiya University,Warangal(Urban),Computer Science,696,1958,1958,2058,2698,5708,8058,97.0,9.0,41.9
+Kakatiya University,Warangal(Urban),Artificial Intelligence,811,2508,2508,2743,3278,7120,8578,93.1,10.6,24.5
+Kakatiya University,Warangal(Urban),Data Science,722,2434,2434,2759,3997,7126,8470,83.2,8.1,33.4
+Kakatiya University,Warangal(Urban),Electronics and Communication,1794,4247,4247,4853,6071,12130,17154,80.6,7.0,19.3
+Kakatiya University,Warangal(Urban),Electrical and Electronics,3544,6153,6153,6929,10086,21052,25448,82.1,6.6,15.6
+Kakatiya University,Warangal(Urban),Mechanical Engineering,3889,6124,6124,6801,9294,20834,23265,78.9,7.2,17.1
+Kakatiya University,Warangal(Urban),Civil Engineering,3547,5193,5193,5521,7664,13731,16853,83.2,6.6,22.4
+Osmania University,Hyderabad,Computer Science,685,2025,2025,2249,3107,5863,8308,92.7,11.2,36.8
+Osmania University,Hyderabad,Artificial Intelligence,752,1800,1800,2038,2821,5594,6235,98.0,10.1,24.7
+Osmania University,Hyderabad,Data Science,1499,2555,2555,2752,3951,7986,9494,82.4,6.9,23.3
+Osmania University,Hyderabad,Electronics and Communication,2462,4602,4602,5144,7941,11643,16791,77.6,6.3,14.9
+Osmania University,Hyderabad,Electrical and Electronics,4689,6436,6436,6788,10221,19254,19429,80.0,7.9,16.0
+Osmania University,Hyderabad,Mechanical Engineering,2285,5265,5265,5630,7923,16162,17338,83.3,7.1,25.7
+Osmania University,Hyderabad,Civil Engineering,5157,8141,8141,9135,11541,26995,31485,83.3,6.2,26.9
+DVR College of Engineering and Technology,Sangareddy,Computer Science,30433,45905,45905,52009,73614,140000,140000,67.6,4.6,13.2
+DVR College of Engineering and Technology,Sangareddy,Artificial Intelligence,21967,51437,51437,55414,69385,138610,140000,45.5,5.3,13.4
+DVR College of Engineering and Technology,Sangareddy,Data Science,35607,69655,69655,77110,117379,140000,140000,42.8,2.5,10.2
+DVR College of Engineering and Technology,Sangareddy,Electronics and Communication,65896,99403,99403,106322,138190,140000,140000,54.1,2.0,7.2
+DVR College of Engineering and Technology,Sangareddy,Electrical and Electronics,123654,130000,130000,148856,140000,140000,140000,47.7,2.5,6.3
+DVR College of Engineering and Technology,Sangareddy,Mechanical Engineering,111165,130000,130000,147251,140000,140000,140000,52.2,2.2,5.4
+DVR College of Engineering and Technology,Sangareddy,Civil Engineering,113637,130000,130000,142202,140000,140000,140000,45.0,2.0,4.2
+Kakatiya Institute of Technology and Science,Warangal(Urban),Computer Science,8357,22347,22347,23637,30533,63939,76089,77.9,5.9,16.4
+Kakatiya Institute of Technology and Science,Warangal(Urban),Artificial Intelligence,11136,16086,16086,18474,25892,55811,59244,78.4,7.0,23.9
+Kakatiya Institute of Technology and Science,Warangal(Urban),Data Science,4923,9676,9676,11052,16238,26739,33752,71.2,6.2,24.5
+Kakatiya Institute of Technology and Science,Warangal(Urban),Electronics and Communication,8130,18484,18484,19585,26200,55079,58465,72.1,6.2,14.9
+Kakatiya Institute of Technology and Science,Warangal(Urban),Electrical and Electronics,21394,34096,34096,36946,53258,117542,118769,68.4,3.5,16.2
+Kakatiya Institute of Technology and Science,Warangal(Urban),Mechanical Engineering,12707,27107,27107,29128,46346,92320,96335,79.3,4.1,20.4
+Kakatiya Institute of Technology and Science,Warangal(Urban),Civil Engineering,10522,25107,25107,27121,36481,80439,76146,71.2,4.4,13.2
+Gandhi Institute of Technology and Management,Sangareddy,Computer Science,10067,18586,18586,20724,25027,56952,61873,73.2,5.9,27.2
+Gandhi Institute of Technology and Management,Sangareddy,Artificial Intelligence,2950,17765,17765,20382,27473,51355,70787,86.1,7.3,34.2
+Gandhi Institute of Technology and Management,Sangareddy,Data Science,3874,16838,16838,17747,29176,50083,71938,74.9,5.3,12.3
+Gandhi Institute of Technology and Management,Sangareddy,Electronics and Communication,4166,7634,7634,8353,12865,26107,29810,76.9,4.9,13.1
+Gandhi Institute of Technology and Management,Sangareddy,Electrical and Electronics,35013,45805,45805,48167,72233,140000,139416,59.7,3.7,14.9
+Gandhi Institute of Technology and Management,Sangareddy,Mechanical Engineering,15172,19638,19638,22238,28842,51441,64178,78.2,6.0,25.8
+Gandhi Institute of Technology and Management,Sangareddy,Civil Engineering,33642,40524,40524,45797,58302,136170,140000,63.9,3.3,14.7
+MNR College of Engineering and Technology,Sangareddy,Computer Science,28563,69109,69109,73257,113646,140000,140000,69.8,4.8,11.8
+MNR College of Engineering and Technology,Sangareddy,Artificial Intelligence,29168,71622,71622,79121,117566,140000,140000,49.2,4.3,13.7
+MNR College of Engineering and Technology,Sangareddy,Data Science,51479,67133,67133,75883,108731,140000,140000,40.2,2.1,9.1
+MNR College of Engineering and Technology,Sangareddy,Electronics and Communication,61088,104872,104872,116985,140000,140000,140000,50.3,2.8,9.8
+MNR College of Engineering and Technology,Sangareddy,Electrical and Electronics,140923,130000,130000,144216,140000,140000,140000,50.2,2.0,4.5
+MNR College of Engineering and Technology,Sangareddy,Mechanical Engineering,134367,130000,130000,139547,140000,140000,140000,34.7,2.3,6.3
+MNR College of Engineering and Technology,Sangareddy,Civil Engineering,114489,130000,130000,146901,140000,140000,140000,44.2,2.0,4.9
+Chaitanya Bharathi Institute of Technology,Rangareddy,Computer Science,1904,9447,9447,10547,13260,26609,35027,87.0,7.7,31.8
+Chaitanya Bharathi Institute of Technology,Rangareddy,Artificial Intelligence,2544,16799,16799,18077,25685,56214,70829,89.4,8.1,30.8
+Chaitanya Bharathi Institute of Technology,Rangareddy,Data Science,3887,7138,7138,8202,10093,22010,24492,72.9,4.8,17.8
+Chaitanya Bharathi Institute of Technology,Rangareddy,Electronics and Communication,5959,14887,14887,15777,20530,52074,64697,75.7,5.3,18.8
+Chaitanya Bharathi Institute of Technology,Rangareddy,Electrical and Electronics,40956,45296,45296,51355,79436,140000,140000,56.6,3.7,14.0
+Chaitanya Bharathi Institute of Technology,Rangareddy,Mechanical Engineering,29150,32404,32404,35020,56130,106810,125976,65.1,4.5,21.2
+Chaitanya Bharathi Institute of Technology,Rangareddy,Civil Engineering,30504,36725,36725,41012,52140,116579,139161,67.4,3.0,10.9
+MLR Institute of Technology,Medchal-Malkajgiri,Computer Science,5893,11585,11585,12353,16743,34478,51661,77.6,6.4,30.5
+MLR Institute of Technology,Medchal-Malkajgiri,Artificial Intelligence,7201,17945,17945,20456,24318,56858,68603,76.5,6.2,29.4
+MLR Institute of Technology,Medchal-Malkajgiri,Data Science,15738,29370,29370,30854,45497,93354,92703,63.0,4.5,19.1
+MLR Institute of Technology,Medchal-Malkajgiri,Electronics and Communication,6424,18789,18789,20785,25621,51268,75946,74.5,6.0,25.2
+MLR Institute of Technology,Medchal-Malkajgiri,Electrical and Electronics,8177,19776,19776,22737,30541,65137,81874,78.1,4.2,8.8
+MLR Institute of Technology,Medchal-Malkajgiri,Mechanical Engineering,46712,52502,52502,55725,69555,140000,140000,69.3,3.4,15.2
+MLR Institute of Technology,Medchal-Malkajgiri,Civil Engineering,20306,30884,30884,33135,46223,81824,110540,67.4,3.2,15.5
+Sridevi Women's Engineering College,Rangareddy,Computer Science,23442,40020,40020,43365,70308,127649,140000,48.5,4.5,20.3
+Sridevi Women's Engineering College,Rangareddy,Artificial Intelligence,24036,55898,55898,59279,97777,140000,140000,59.8,4.1,12.1
+Sridevi Women's Engineering College,Rangareddy,Data Science,54475,83513,83513,89179,136379,140000,140000,36.0,2.4,10.3
+Sridevi Women's Engineering College,Rangareddy,Electronics and Communication,67276,108020,108020,114445,140000,140000,140000,41.8,2.0,7.1
+Sridevi Women's Engineering College,Rangareddy,Electrical and Electronics,139393,130000,130000,142794,140000,140000,140000,44.2,2.0,6.4
+Sridevi Women's Engineering College,Rangareddy,Mechanical Engineering,124479,130000,130000,138045,140000,140000,140000,49.4,2.4,10.3
+Sridevi Women's Engineering College,Rangareddy,Civil Engineering,93797,122088,122088,138438,140000,140000,140000,31.6,2.0,9.2
+Vasavi College of Engineering,Rangareddy,Computer Science,23771,60428,60428,66460,80330,140000,140000,56.3,4.5,12.5
+Vasavi College of Engineering,Rangareddy,Artificial Intelligence,23349,66528,66528,74235,115783,140000,140000,62.3,5.4,19.1
+Vasavi College of Engineering,Rangareddy,Data Science,40555,61807,61807,68803,103643,140000,140000,41.6,2.0,9.0
+Vasavi College of Engineering,Rangareddy,Electronics and Communication,84211,112204,112204,125928,140000,140000,140000,53.5,2.9,6.6
+Vasavi College of Engineering,Rangareddy,Electrical and Electronics,118280,130000,130000,140250,140000,140000,140000,49.4,2.0,8.8
+Vasavi College of Engineering,Rangareddy,Mechanical Engineering,120197,130000,130000,136923,140000,140000,140000,52.8,2.5,7.1
+Vasavi College of Engineering,Rangareddy,Civil Engineering,132276,130000,130000,148749,140000,140000,140000,53.7,2.6,10.9
+Bandari Srinivas Institute of Technology,Rangareddy,Computer Science,8200,22046,22046,23742,36772,75019,98837,83.0,6.3,16.2
+Bandari Srinivas Institute of Technology,Rangareddy,Artificial Intelligence,3749,7790,7790,8293,12452,19590,28240,85.2,7.6,33.3
+Bandari Srinivas Institute of Technology,Rangareddy,Data Science,10008,15460,15460,16760,22094,52587,48235,63.5,4.5,10.5
+Bandari Srinivas Institute of Technology,Rangareddy,Electronics and Communication,7556,15269,15269,16510,27199,45596,59306,73.5,5.6,24.6
+Bandari Srinivas Institute of Technology,Rangareddy,Electrical and Electronics,36568,45100,45100,51710,78697,138881,140000,58.7,4.3,19.4
+Bandari Srinivas Institute of Technology,Rangareddy,Mechanical Engineering,11684,24461,24461,25984,38112,84005,92869,77.0,5.6,14.2
+Bandari Srinivas Institute of Technology,Rangareddy,Civil Engineering,12497,26586,26586,29681,34836,73779,80127,71.0,5.4,12.4
+KG Reddy Engineering College,Rangareddy,Computer Science,32528,50041,50041,53752,67085,140000,140000,63.0,4.2,19.2
+KG Reddy Engineering College,Rangareddy,Artificial Intelligence,35646,66483,66483,74136,117119,140000,140000,58.3,5.3,16.1
+KG Reddy Engineering College,Rangareddy,Data Science,53053,69831,69831,78196,103353,140000,140000,34.5,2.3,11.3
+KG Reddy Engineering College,Rangareddy,Electronics and Communication,66345,81430,81430,87684,118420,140000,140000,51.6,2.0,4.1
+KG Reddy Engineering College,Rangareddy,Electrical and Electronics,109645,126447,126447,137723,140000,140000,140000,33.2,2.5,11.6
+KG Reddy Engineering College,Rangareddy,Mechanical Engineering,131512,130000,130000,148017,140000,140000,140000,36.8,2.7,10.5
+KG Reddy Engineering College,Rangareddy,Civil Engineering,154401,130000,130000,139619,140000,140000,140000,32.9,2.3,9.2
+Vardhaman College of Engineering,Rangareddy,Computer Science,34827,70750,70750,76300,111536,140000,140000,68.9,5.5,25.7
+Vardhaman College of Engineering,Rangareddy,Artificial Intelligence,26015,57720,57720,61883,84160,140000,140000,47.2,4.9,22.4
+Vardhaman College of Engineering,Rangareddy,Data Science,50995,75806,75806,82338,123330,140000,140000,37.1,2.0,7.2
+Vardhaman College of Engineering,Rangareddy,Electronics and Communication,64532,97488,97488,109844,140000,140000,140000,42.0,2.9,5.8
+Vardhaman College of Engineering,Rangareddy,Electrical and Electronics,80549,96370,96370,101436,140000,140000,140000,54.6,2.0,4.0
+Vardhaman College of Engineering,Rangareddy,Mechanical Engineering,126388,130000,130000,143172,140000,140000,140000,41.2,2.0,5.6
+Vardhaman College of Engineering,Rangareddy,Civil Engineering,140850,130000,130000,138844,140000,140000,140000,43.2,2.0,4.8
+"School of Engineering Sciences and Technology, UoH",Rangareddy,Computer Science,28466,59683,59683,64888,96657,140000,140000,64.9,5.2,22.5
+"School of Engineering Sciences and Technology, UoH",Rangareddy,Artificial Intelligence,35340,77953,77953,86606,137360,140000,140000,61.9,4.3,13.1
+"School of Engineering Sciences and Technology, UoH",Rangareddy,Data Science,48822,85698,85698,97728,140000,140000,140000,54.5,2.9,7.6
+"School of Engineering Sciences and Technology, UoH",Rangareddy,Electronics and Communication,78565,115449,115449,121627,140000,140000,140000,42.5,2.0,9.9
+"School of Engineering Sciences and Technology, UoH",Rangareddy,Electrical and Electronics,114025,130000,130000,144686,140000,140000,140000,52.9,2.0,4.1
+"School of Engineering Sciences and Technology, UoH",Rangareddy,Mechanical Engineering,135904,130000,130000,148929,140000,140000,140000,45.3,2.0,9.6
+"School of Engineering Sciences and Technology, UoH",Rangareddy,Civil Engineering,152918,130000,130000,148305,140000,140000,140000,39.5,2.0,8.2
+Maturi Venkata Subba Rao Engineering College,Rangareddy,Computer Science,32514,60104,60104,65918,107089,140000,140000,47.6,4.3,16.0
+Maturi Venkata Subba Rao Engineering College,Rangareddy,Artificial Intelligence,27022,72017,72017,80424,113525,140000,140000,53.1,4.6,9.4
+Maturi Venkata Subba Rao Engineering College,Rangareddy,Data Science,43083,67987,67987,72674,97450,140000,140000,49.4,2.9,10.0
+Maturi Venkata Subba Rao Engineering College,Rangareddy,Electronics and Communication,73178,102794,102794,112829,140000,140000,140000,46.6,2.7,10.5
+Maturi Venkata Subba Rao Engineering College,Rangareddy,Electrical and Electronics,92627,115777,115777,126410,140000,140000,140000,43.1,2.0,5.2
+Maturi Venkata Subba Rao Engineering College,Rangareddy,Mechanical Engineering,162791,130000,130000,142910,140000,140000,140000,32.1,2.4,5.7
+Maturi Venkata Subba Rao Engineering College,Rangareddy,Civil Engineering,110767,130000,130000,138890,140000,140000,140000,47.7,2.6,6.9
+Aurora's Technological and Research Institute,Hyderabad,Computer Science,32527,54738,54738,60119,71701,140000,140000,53.5,5.3,23.7
+Aurora's Technological and Research Institute,Hyderabad,Artificial Intelligence,30009,53654,53654,57471,90456,140000,140000,63.2,5.4,15.7
+Aurora's Technological and Research Institute,Hyderabad,Data Science,34561,76880,76880,87425,125657,140000,140000,48.6,2.5,5.7
+Aurora's Technological and Research Institute,Hyderabad,Electronics and Communication,45714,76274,76274,87019,120751,140000,140000,33.5,2.6,10.3
+Aurora's Technological and Research Institute,Hyderabad,Electrical and Electronics,125883,130000,130000,148473,140000,140000,140000,30.2,2.0,6.7
+Aurora's Technological and Research Institute,Hyderabad,Mechanical Engineering,108111,130000,130000,136563,140000,140000,140000,39.3,2.4,5.0
+Aurora's Technological and Research Institute,Hyderabad,Civil Engineering,106462,129211,129211,136970,140000,140000,140000,54.2,2.4,9.1
+Tammannagari Ramakrishna Reddy College of Engineering,Rangareddy,Computer Science,33351,77675,77675,89057,118473,140000,140000,67.2,4.3,20.1
+Tammannagari Ramakrishna Reddy College of Engineering,Rangareddy,Artificial Intelligence,23254,50783,50783,55386,81215,140000,140000,54.7,4.4,20.7
+Tammannagari Ramakrishna Reddy College of Engineering,Rangareddy,Data Science,41346,67380,67380,74940,117927,140000,140000,45.9,2.4,10.6
+Tammannagari Ramakrishna Reddy College of Engineering,Rangareddy,Electronics and Communication,70013,103763,103763,116518,140000,140000,140000,48.2,2.6,5.9
+Tammannagari Ramakrishna Reddy College of Engineering,Rangareddy,Electrical and Electronics,76362,91666,91666,98120,131129,140000,140000,40.4,2.5,6.8
+Tammannagari Ramakrishna Reddy College of Engineering,Rangareddy,Mechanical Engineering,119632,130000,130000,149411,140000,140000,140000,53.5,2.6,8.4
+Tammannagari Ramakrishna Reddy College of Engineering,Rangareddy,Civil Engineering,136691,130000,130000,141159,140000,140000,140000,52.7,2.8,5.7
+Bhoj Reddy Engineering College for Women,Hyderabad,Computer Science,22859,40240,40240,44421,70105,108321,124679,51.4,4.3,21.3
+Bhoj Reddy Engineering College for Women,Hyderabad,Artificial Intelligence,21999,66347,66347,73975,95054,140000,140000,64.6,4.1,12.4
+Bhoj Reddy Engineering College for Women,Hyderabad,Data Science,36619,81526,81526,89219,114683,140000,140000,42.1,2.5,12.6
+Bhoj Reddy Engineering College for Women,Hyderabad,Electronics and Communication,65509,106540,106540,116609,140000,140000,140000,35.1,2.5,11.6
+Bhoj Reddy Engineering College for Women,Hyderabad,Electrical and Electronics,95146,123322,123322,136590,140000,140000,140000,53.3,2.5,7.7
+Bhoj Reddy Engineering College for Women,Hyderabad,Mechanical Engineering,99357,130000,130000,146116,140000,140000,140000,31.4,2.0,5.2
+Bhoj Reddy Engineering College for Women,Hyderabad,Civil Engineering,138836,130000,130000,144743,140000,140000,140000,38.6,2.0,7.9
+Deccan College of Engineering and Technology,Hyderabad,Computer Science,27031,45899,45899,51135,74421,126753,140000,54.4,4.8,10.1
+Deccan College of Engineering and Technology,Hyderabad,Artificial Intelligence,31384,49276,49276,52520,84189,140000,140000,54.4,4.2,10.8
+Deccan College of Engineering and Technology,Hyderabad,Data Science,32682,72069,72069,79741,106396,140000,140000,37.8,2.3,6.2
+Deccan College of Engineering and Technology,Hyderabad,Electronics and Communication,58498,92571,92571,99695,131028,140000,140000,37.5,2.6,9.9
+Deccan College of Engineering and Technology,Hyderabad,Electrical and Electronics,115967,130000,130000,148263,140000,140000,140000,34.3,2.7,10.6
+Deccan College of Engineering and Technology,Hyderabad,Mechanical Engineering,117980,130000,130000,137963,140000,140000,140000,34.7,2.5,11.4
+Deccan College of Engineering and Technology,Hyderabad,Civil Engineering,113471,130000,130000,146934,140000,140000,140000,49.6,2.8,12.2
+G. Narayanamma Institute of Technology and Science,Hyderabad,Computer Science,3711,16690,16690,18166,27727,54968,66083,90.5,8.7,25.2
+G. Narayanamma Institute of Technology and Science,Hyderabad,Artificial Intelligence,9386,19829,19829,21859,33227,64160,81690,74.0,6.6,22.3
+G. Narayanamma Institute of Technology and Science,Hyderabad,Data Science,4089,15357,15357,16649,23412,45305,68551,73.6,5.0,24.6
+G. Narayanamma Institute of Technology and Science,Hyderabad,Electronics and Communication,9706,14909,14909,15810,24023,39316,56857,66.2,3.9,12.9
+G. Narayanamma Institute of Technology and Science,Hyderabad,Electrical and Electronics,24170,37284,37284,42245,56126,119186,119261,55.8,4.4,16.4
+G. Narayanamma Institute of Technology and Science,Hyderabad,Mechanical Engineering,22813,27382,27382,31325,47932,77758,120517,59.6,4.0,18.5
+G. Narayanamma Institute of Technology and Science,Hyderabad,Civil Engineering,36451,39213,39213,43738,59361,100284,132947,60.4,3.2,13.8
+Islamia College of Engineering and Technology,Hyderabad,Computer Science,31729,71736,71736,81506,102821,140000,140000,66.8,4.7,16.4
+Islamia College of Engineering and Technology,Hyderabad,Artificial Intelligence,33474,55878,55878,61254,89206,140000,140000,56.6,5.1,18.9
+Islamia College of Engineering and Technology,Hyderabad,Data Science,35311,77509,77509,83515,106256,140000,140000,52.6,2.2,6.6
+Islamia College of Engineering and Technology,Hyderabad,Electronics and Communication,43291,60571,60571,67941,104591,140000,140000,51.2,2.0,5.0
+Islamia College of Engineering and Technology,Hyderabad,Electrical and Electronics,92801,109559,109559,125243,140000,140000,140000,48.5,2.6,9.0
+Islamia College of Engineering and Technology,Hyderabad,Mechanical Engineering,114600,130000,130000,142849,140000,140000,140000,47.9,2.0,9.0
+Islamia College of Engineering and Technology,Hyderabad,Civil Engineering,119811,130000,130000,145493,140000,140000,140000,41.7,2.4,11.5
+Keshav Memorial Institute of Technology,Hyderabad,Computer Science,3350,12056,12056,12969,21370,40132,49374,90.9,7.5,35.6
+Keshav Memorial Institute of Technology,Hyderabad,Artificial Intelligence,9308,12206,12206,13035,18335,32825,52263,83.9,5.7,25.3
+Keshav Memorial Institute of Technology,Hyderabad,Data Science,9758,19534,19534,21829,32399,56496,79927,65.5,4.1,15.5
+Keshav Memorial Institute of Technology,Hyderabad,Electronics and Communication,14403,16875,16875,18418,28664,49589,58183,63.8,4.2,10.4
+Keshav Memorial Institute of Technology,Hyderabad,Electrical and Electronics,25018,27037,27037,28481,45272,92458,96786,60.1,4.5,21.0
+Keshav Memorial Institute of Technology,Hyderabad,Mechanical Engineering,22932,36332,36332,41671,55586,105307,140000,61.9,3.4,14.6
+Keshav Memorial Institute of Technology,Hyderabad,Civil Engineering,32972,36948,36948,39973,61892,116868,140000,61.7,3.3,11.8
+Methodist College of Engineering and Technology,Hyderabad,Computer Science,31873,49584,49584,53870,80631,140000,140000,69.9,5.1,13.9
+Methodist College of Engineering and Technology,Hyderabad,Artificial Intelligence,20357,64630,64630,69723,110339,140000,140000,64.8,5.0,23.0
+Methodist College of Engineering and Technology,Hyderabad,Data Science,56380,75673,75673,85502,109534,140000,140000,42.9,2.6,12.2
+Methodist College of Engineering and Technology,Hyderabad,Electronics and Communication,56968,95375,95375,102105,140000,140000,140000,48.8,2.8,8.2
+Methodist College of Engineering and Technology,Hyderabad,Electrical and Electronics,108676,130000,130000,142878,140000,140000,140000,30.5,2.6,8.7
+Methodist College of Engineering and Technology,Hyderabad,Mechanical Engineering,93515,130000,130000,141025,140000,140000,140000,36.9,2.1,10.1
+Methodist College of Engineering and Technology,Hyderabad,Civil Engineering,100878,125859,125859,137310,140000,140000,140000,35.8,2.0,5.3
+Shadan Women's College of Engineering and Technology,Hyderabad,Computer Science,38369,61566,61566,70655,105106,140000,140000,64.5,4.1,12.6
+Shadan Women's College of Engineering and Technology,Hyderabad,Artificial Intelligence,28869,53709,53709,59407,94103,140000,140000,67.0,4.3,18.4
+Shadan Women's College of Engineering and Technology,Hyderabad,Data Science,36928,78572,78572,82732,108396,140000,140000,33.0,2.0,8.4
+Shadan Women's College of Engineering and Technology,Hyderabad,Electronics and Communication,43088,78502,78502,87113,111345,140000,140000,36.1,2.3,5.9
+Shadan Women's College of Engineering and Technology,Hyderabad,Electrical and Electronics,121304,130000,130000,138806,140000,140000,140000,30.3,2.8,11.0
+Shadan Women's College of Engineering and Technology,Hyderabad,Mechanical Engineering,95564,128539,128539,135332,140000,140000,140000,38.2,2.7,11.1
+Shadan Women's College of Engineering and Technology,Hyderabad,Civil Engineering,114198,130000,130000,140604,140000,140000,140000,33.2,3.0,10.0
+Stanley College of Engineering and Technology for Women,Hyderabad,Computer Science,22188,43305,43305,47551,65426,114267,140000,63.4,5.2,23.4
+Stanley College of Engineering and Technology for Women,Hyderabad,Artificial Intelligence,21603,50745,50745,53609,80424,130526,140000,50.0,5.3,23.6
+Stanley College of Engineering and Technology for Women,Hyderabad,Data Science,40705,85702,85702,93204,140000,140000,140000,40.3,2.5,7.4
+Stanley College of Engineering and Technology for Women,Hyderabad,Electronics and Communication,59165,80861,80861,87527,126503,140000,140000,49.8,2.0,7.7
+Stanley College of Engineering and Technology for Women,Hyderabad,Electrical and Electronics,102437,130000,130000,141123,140000,140000,140000,36.4,2.8,5.7
+Stanley College of Engineering and Technology for Women,Hyderabad,Mechanical Engineering,88978,111640,111640,125398,140000,140000,140000,34.1,2.5,12.2
+Stanley College of Engineering and Technology for Women,Hyderabad,Civil Engineering,147107,130000,130000,139177,140000,140000,140000,30.2,2.3,8.0
+Sri Indu College of Engineering and Technology,Rangareddy,Computer Science,22983,38720,38720,40727,68884,106903,138698,57.5,5.3,19.7
+Sri Indu College of Engineering and Technology,Rangareddy,Artificial Intelligence,23761,45713,45713,51472,77804,121897,140000,47.6,4.2,13.3
+Sri Indu College of Engineering and Technology,Rangareddy,Data Science,45225,88245,88245,94605,140000,140000,140000,43.3,2.7,5.5
+Sri Indu College of Engineering and Technology,Rangareddy,Electronics and Communication,57115,76010,76010,81080,112113,140000,140000,36.6,2.0,4.1
+Sri Indu College of Engineering and Technology,Rangareddy,Electrical and Electronics,86121,124007,124007,138222,140000,140000,140000,42.6,2.6,10.7
+Sri Indu College of Engineering and Technology,Rangareddy,Mechanical Engineering,111802,130000,130000,146422,140000,140000,140000,52.4,2.5,5.2
+Sri Indu College of Engineering and Technology,Rangareddy,Civil Engineering,88448,103799,103799,117691,136628,140000,140000,48.4,2.0,8.4
+Sri Datta College of Engineering,Rangareddy,Computer Science,33647,65749,65749,72199,101213,140000,140000,57.7,4.6,22.3
+Sri Datta College of Engineering,Rangareddy,Artificial Intelligence,30629,69769,69769,75006,104356,140000,140000,57.8,4.4,20.3
+Sri Datta College of Engineering,Rangareddy,Data Science,51451,70790,70790,78339,123546,140000,140000,43.4,2.1,5.2
+Sri Datta College of Engineering,Rangareddy,Electronics and Communication,66800,110448,110448,118211,140000,140000,140000,46.2,2.4,7.7
+Sri Datta College of Engineering,Rangareddy,Electrical and Electronics,129812,130000,130000,140388,140000,140000,140000,36.6,2.8,9.2
+Sri Datta College of Engineering,Rangareddy,Mechanical Engineering,88702,126180,126180,134255,140000,140000,140000,34.7,2.5,11.0
+Sri Datta College of Engineering,Rangareddy,Civil Engineering,110067,130000,130000,143882,140000,140000,140000,46.9,2.0,9.6
+Bharath Institute of Science and Technology,Rangareddy,Computer Science,22975,60848,60848,64906,83751,140000,140000,64.6,4.6,21.1
+Bharath Institute of Science and Technology,Rangareddy,Artificial Intelligence,23899,68136,68136,74971,111736,140000,140000,46.5,5.1,17.2
+Bharath Institute of Science and Technology,Rangareddy,Data Science,32574,72124,72124,81982,97115,140000,140000,42.7,2.0,5.6
+Bharath Institute of Science and Technology,Rangareddy,Electronics and Communication,52752,82819,82819,93519,129621,140000,140000,50.3,2.0,8.4
+Bharath Institute of Science and Technology,Rangareddy,Electrical and Electronics,123554,130000,130000,145500,140000,140000,140000,46.8,2.6,10.3
+Bharath Institute of Science and Technology,Rangareddy,Mechanical Engineering,85946,122013,122013,140290,140000,140000,140000,46.4,2.4,8.6
+Bharath Institute of Science and Technology,Rangareddy,Civil Engineering,117108,130000,130000,136738,140000,140000,140000,42.4,2.2,5.0
+Guru Nanak Institute of Technology,Rangareddy,Computer Science,9392,20118,20118,21289,30511,58164,61200,79.1,6.9,22.8
+Guru Nanak Institute of Technology,Rangareddy,Artificial Intelligence,10482,21981,21981,23958,31438,65579,87758,81.8,5.5,24.4
+Guru Nanak Institute of Technology,Rangareddy,Data Science,3808,13693,13693,15236,18776,37644,51500,79.9,6.2,29.5
+Guru Nanak Institute of Technology,Rangareddy,Electronics and Communication,18825,32629,32629,36369,48300,97772,120841,55.1,4.4,13.4
+Guru Nanak Institute of Technology,Rangareddy,Electrical and Electronics,29933,34862,34862,38018,52110,108445,140000,58.5,3.9,15.3
+Guru Nanak Institute of Technology,Rangareddy,Mechanical Engineering,13528,24750,24750,27339,34685,85340,105260,78.2,5.0,20.0
+Guru Nanak Institute of Technology,Rangareddy,Civil Engineering,10557,18767,18767,21004,27970,57531,77112,76.3,6.2,29.0
+SCIENT Institute of Technology,Rangareddy,Computer Science,2257,14081,14081,15175,21618,43615,48080,88.0,7.4,33.3
+SCIENT Institute of Technology,Rangareddy,Artificial Intelligence,12021,25935,25935,27342,44938,73564,91390,78.0,6.8,20.4
+SCIENT Institute of Technology,Rangareddy,Data Science,3690,11171,11171,11970,17940,37872,42633,71.7,4.5,21.3
+SCIENT Institute of Technology,Rangareddy,Electronics and Communication,8553,18946,18946,20966,29312,54220,63496,70.1,4.3,15.9
+SCIENT Institute of Technology,Rangareddy,Electrical and Electronics,32078,39501,39501,45254,63710,135467,136360,64.6,4.4,15.3
+SCIENT Institute of Technology,Rangareddy,Mechanical Engineering,9228,21956,21956,24531,37132,73284,91884,71.9,6.1,28.8
+SCIENT Institute of Technology,Rangareddy,Civil Engineering,11159,24764,24764,27642,37369,76356,77414,70.9,4.8,22.3
+Teegala Krishna Reddy Engineering College,Rangareddy,Computer Science,37869,61562,61562,69675,96492,140000,140000,68.7,5.3,12.6
+Teegala Krishna Reddy Engineering College,Rangareddy,Artificial Intelligence,20958,50016,50016,56913,68851,140000,140000,62.5,5.3,13.6
+Teegala Krishna Reddy Engineering College,Rangareddy,Data Science,50014,72453,72453,82476,112502,140000,140000,49.1,2.0,6.5
+Teegala Krishna Reddy Engineering College,Rangareddy,Electronics and Communication,49388,92497,92497,103331,132254,140000,140000,45.5,2.1,9.6
+Teegala Krishna Reddy Engineering College,Rangareddy,Electrical and Electronics,143407,130000,130000,145339,140000,140000,140000,44.8,2.1,6.5
+Teegala Krishna Reddy Engineering College,Rangareddy,Mechanical Engineering,133092,130000,130000,146860,140000,140000,140000,42.4,2.7,8.4
+Teegala Krishna Reddy Engineering College,Rangareddy,Civil Engineering,127147,130000,130000,148835,140000,140000,140000,50.9,2.0,5.2
+TKR College of Engineering and Technology,Rangareddy,Computer Science,21978,56105,56105,59531,93771,140000,140000,51.8,4.1,17.6
+TKR College of Engineering and Technology,Rangareddy,Artificial Intelligence,37413,71150,71150,77199,106189,140000,140000,53.4,4.7,9.8
+TKR College of Engineering and Technology,Rangareddy,Data Science,32840,70547,70547,76482,102603,140000,140000,31.8,2.6,8.3
+TKR College of Engineering and Technology,Rangareddy,Electronics and Communication,72399,115809,115809,122375,140000,140000,140000,50.6,2.1,8.0
+TKR College of Engineering and Technology,Rangareddy,Electrical and Electronics,156302,130000,130000,144783,140000,140000,140000,48.2,2.2,8.3
+TKR College of Engineering and Technology,Rangareddy,Mechanical Engineering,97264,130000,130000,140577,140000,140000,140000,36.5,2.5,11.9
+TKR College of Engineering and Technology,Rangareddy,Civil Engineering,119522,130000,130000,139833,140000,140000,140000,31.0,3.0,12.1
+Mahaveer Institute of Science and Technology,Hyderabad,Computer Science,21508,36961,36961,39502,61278,120112,117083,46.2,5.1,19.4
+Mahaveer Institute of Science and Technology,Hyderabad,Artificial Intelligence,37829,57150,57150,61480,92081,140000,140000,56.7,4.3,15.2
+Mahaveer Institute of Science and Technology,Hyderabad,Data Science,45532,67307,67307,72457,111883,140000,140000,38.7,2.3,6.3
+Mahaveer Institute of Science and Technology,Hyderabad,Electronics and Communication,51617,94036,94036,102691,140000,140000,140000,45.0,2.3,10.6
+Mahaveer Institute of Science and Technology,Hyderabad,Electrical and Electronics,101711,130000,130000,145226,140000,140000,140000,44.0,2.6,12.8
+Mahaveer Institute of Science and Technology,Hyderabad,Mechanical Engineering,152422,130000,130000,139864,140000,140000,140000,42.6,2.7,11.5
+Mahaveer Institute of Science and Technology,Hyderabad,Civil Engineering,133908,130000,130000,146489,140000,140000,140000,52.7,2.0,6.9
+Vaagdevi Engineering College,Warangal-Rural,Computer Science,29922,47900,47900,52785,65878,122425,140000,64.7,4.1,19.6
+Vaagdevi Engineering College,Warangal-Rural,Artificial Intelligence,37376,80630,80630,92214,119095,140000,140000,56.0,4.8,12.0
+Vaagdevi Engineering College,Warangal-Rural,Data Science,48119,66214,66214,75741,112455,140000,140000,43.4,2.0,9.3
+Vaagdevi Engineering College,Warangal-Rural,Electronics and Communication,59527,91723,91723,103254,140000,140000,140000,44.2,2.0,4.2
+Vaagdevi Engineering College,Warangal-Rural,Electrical and Electronics,110152,130000,130000,137370,140000,140000,140000,51.1,2.0,7.6
+Vaagdevi Engineering College,Warangal-Rural,Mechanical Engineering,123061,130000,130000,149162,140000,140000,140000,44.2,2.0,8.8
+Vaagdevi Engineering College,Warangal-Rural,Civil Engineering,119346,130000,130000,144810,140000,140000,140000,38.5,2.9,10.5
+Vaagdevi College of Engineering,Warangal-Rural,Computer Science,38611,59291,59291,66097,98951,140000,140000,66.2,4.5,14.4
+Vaagdevi College of Engineering,Warangal-Rural,Artificial Intelligence,32080,50632,50632,56235,86846,140000,140000,58.5,5.1,24.4
+Vaagdevi College of Engineering,Warangal-Rural,Data Science,52149,77897,77897,86409,124931,140000,140000,47.5,2.0,8.8
+Vaagdevi College of Engineering,Warangal-Rural,Electronics and Communication,73249,102415,102415,109076,140000,140000,140000,39.4,2.6,8.6
+Vaagdevi College of Engineering,Warangal-Rural,Electrical and Electronics,110282,130000,130000,137921,140000,140000,140000,37.3,2.3,6.2
+Vaagdevi College of Engineering,Warangal-Rural,Mechanical Engineering,92171,130000,130000,142690,140000,140000,140000,48.3,2.0,7.1
+Vaagdevi College of Engineering,Warangal-Rural,Civil Engineering,99925,130000,130000,139401,140000,140000,140000,40.6,2.6,8.6
+Sumathi Reddy Institute of Technology for Women,Warangal,Computer Science,3246,17979,17979,19303,25626,61668,72577,89.6,6.7,14.7
+Sumathi Reddy Institute of Technology for Women,Warangal,Artificial Intelligence,10015,22006,22006,23864,31538,66777,90965,74.3,7.0,20.6
+Sumathi Reddy Institute of Technology for Women,Warangal,Data Science,14976,22732,22732,24770,39480,58583,101884,65.5,3.2,8.8
+Sumathi Reddy Institute of Technology for Women,Warangal,Electronics and Communication,21543,31079,31079,34720,43073,91592,127247,67.0,4.1,12.6
+Sumathi Reddy Institute of Technology for Women,Warangal,Electrical and Electronics,38489,51606,51606,58537,86205,140000,140000,63.8,3.2,11.3
+Sumathi Reddy Institute of Technology for Women,Warangal,Mechanical Engineering,29753,35533,35533,40630,50405,101395,126740,58.8,3.7,14.9
+Sumathi Reddy Institute of Technology for Women,Warangal,Civil Engineering,43296,46827,46827,50958,63460,122188,140000,61.2,3.2,11.7
+AAR Mahaveer Engineering College,Hyderabad,Computer Science,34450,56100,56100,60490,98256,140000,140000,62.3,4.1,10.8
+AAR Mahaveer Engineering College,Hyderabad,Artificial Intelligence,23671,61177,61177,66378,87904,140000,140000,50.5,4.1,8.3
+AAR Mahaveer Engineering College,Hyderabad,Data Science,44498,84604,84604,91478,112164,140000,140000,42.6,2.0,7.2
+AAR Mahaveer Engineering College,Hyderabad,Electronics and Communication,79534,115019,115019,132009,140000,140000,140000,39.7,2.3,10.2
+AAR Mahaveer Engineering College,Hyderabad,Electrical and Electronics,134585,130000,130000,137963,140000,140000,140000,52.3,2.2,10.1
+AAR Mahaveer Engineering College,Hyderabad,Mechanical Engineering,113666,130000,130000,140880,140000,140000,140000,40.0,2.4,5.2
+AAR Mahaveer Engineering College,Hyderabad,Civil Engineering,102009,118031,118031,130041,140000,140000,140000,37.7,2.3,5.4
+Muffakam Jha College of Engineering and Technology,Hyderabad,Computer Science,31352,71292,71292,81736,94297,140000,140000,50.8,5.3,25.3
+Muffakam Jha College of Engineering and Technology,Hyderabad,Artificial Intelligence,34892,69979,69979,77057,119161,140000,140000,50.0,4.4,16.1
+Muffakam Jha College of Engineering and Technology,Hyderabad,Data Science,48393,83785,83785,88613,131277,140000,140000,34.3,2.7,8.9
+Muffakam Jha College of Engineering and Technology,Hyderabad,Electronics and Communication,71987,111163,111163,122171,140000,140000,140000,31.8,2.9,12.2
+Muffakam Jha College of Engineering and Technology,Hyderabad,Electrical and Electronics,88124,127486,127486,144213,140000,140000,140000,31.9,2.6,8.1
+Muffakam Jha College of Engineering and Technology,Hyderabad,Mechanical Engineering,90022,122262,122262,140428,140000,140000,140000,46.3,2.4,9.5
+Muffakam Jha College of Engineering and Technology,Hyderabad,Civil Engineering,152203,130000,130000,144622,140000,140000,140000,45.8,2.9,11.1
+Princeton College of Engineering and Technology,Rangareddy,Computer Science,30738,60496,60496,68180,98890,140000,140000,51.3,5.4,18.9
+Princeton College of Engineering and Technology,Rangareddy,Artificial Intelligence,23198,59209,59209,66161,96394,140000,140000,68.8,4.4,17.1
+Princeton College of Engineering and Technology,Rangareddy,Data Science,33236,58116,58116,65794,97918,140000,140000,51.8,2.3,5.1
+Princeton College of Engineering and Technology,Rangareddy,Electronics and Communication,58773,93164,93164,100518,130809,140000,140000,40.6,2.0,7.4
+Princeton College of Engineering and Technology,Rangareddy,Electrical and Electronics,140911,130000,130000,148657,140000,140000,140000,53.7,2.5,5.5
+Princeton College of Engineering and Technology,Rangareddy,Mechanical Engineering,88658,119494,119494,132168,140000,140000,140000,40.1,2.3,11.1
+Princeton College of Engineering and Technology,Rangareddy,Civil Engineering,117576,130000,130000,137730,140000,140000,140000,48.8,2.0,9.5
+Shadan College of Engineering & Technology,Rangareddy,Computer Science,26235,54218,54218,60745,95695,140000,140000,51.9,4.6,9.9
+Shadan College of Engineering & Technology,Rangareddy,Artificial Intelligence,42155,67677,67677,75226,97477,140000,140000,48.7,5.0,23.4
+Shadan College of Engineering & Technology,Rangareddy,Data Science,53241,70153,70153,74764,118181,140000,140000,32.3,2.0,5.1
+Shadan College of Engineering & Technology,Rangareddy,Electronics and Communication,51892,67298,67298,73200,96458,140000,140000,48.8,2.3,6.5
+Shadan College of Engineering & Technology,Rangareddy,Electrical and Electronics,140013,130000,130000,142717,140000,140000,140000,39.6,2.0,8.0
+Shadan College of Engineering & Technology,Rangareddy,Mechanical Engineering,127191,130000,130000,144226,140000,140000,140000,40.7,2.0,4.4
+Shadan College of Engineering & Technology,Rangareddy,Civil Engineering,97250,120398,120398,128618,140000,140000,140000,36.0,2.0,6.5
+Matrusri Engineering College,Hyderabad,Computer Science,22508,40662,40662,43970,59104,127984,140000,65.4,5.2,19.7
+Matrusri Engineering College,Hyderabad,Artificial Intelligence,37618,63332,63332,67846,110506,140000,140000,46.3,5.5,18.9
+Matrusri Engineering College,Hyderabad,Data Science,27688,70703,70703,78770,94350,140000,140000,36.4,2.6,6.4
+Matrusri Engineering College,Hyderabad,Electronics and Communication,44874,62373,62373,69954,87198,140000,140000,45.1,2.0,6.4
+Matrusri Engineering College,Hyderabad,Electrical and Electronics,136435,130000,130000,141022,140000,140000,140000,30.2,2.3,6.3
+Matrusri Engineering College,Hyderabad,Mechanical Engineering,123545,130000,130000,146093,140000,140000,140000,31.8,2.0,8.2
+Matrusri Engineering College,Hyderabad,Civil Engineering,130026,130000,130000,141346,140000,140000,140000,36.8,2.6,5.5
+CVR College of Engineering,Rangareddy,Computer Science,26177,55557,55557,63613,90516,140000,140000,48.8,4.2,16.1
+CVR College of Engineering,Rangareddy,Artificial Intelligence,28533,58551,58551,65399,80473,140000,140000,52.1,5.4,16.0
+CVR College of Engineering,Rangareddy,Data Science,37112,80051,80051,87448,140000,140000,140000,44.5,2.4,8.9
+CVR College of Engineering,Rangareddy,Electronics and Communication,54849,82215,82215,88880,140000,140000,140000,44.0,2.8,13.6
+CVR College of Engineering,Rangareddy,Electrical and Electronics,154540,130000,130000,140144,140000,140000,140000,50.5,2.5,9.6
+CVR College of Engineering,Rangareddy,Mechanical Engineering,159884,130000,130000,147350,140000,140000,140000,47.0,2.8,7.6
+CVR College of Engineering,Rangareddy,Civil Engineering,129719,130000,130000,143707,140000,140000,140000,35.5,2.5,9.2
+Nawab Shah Alam Khan College of Engineering and Technology,Hyderabad,Computer Science,22061,46418,46418,52938,76790,140000,140000,59.2,4.2,19.5
+Nawab Shah Alam Khan College of Engineering and Technology,Hyderabad,Artificial Intelligence,25567,52801,52801,59496,82810,140000,140000,59.6,4.5,18.1
+Nawab Shah Alam Khan College of Engineering and Technology,Hyderabad,Data Science,51239,81836,81836,88467,130494,140000,140000,33.9,2.0,8.8
+Nawab Shah Alam Khan College of Engineering and Technology,Hyderabad,Electronics and Communication,62200,82685,82685,93456,117898,140000,140000,31.2,2.7,12.8
+Nawab Shah Alam Khan College of Engineering and Technology,Hyderabad,Electrical and Electronics,88884,128188,128188,146229,140000,140000,140000,35.1,2.0,6.0
+Nawab Shah Alam Khan College of Engineering and Technology,Hyderabad,Mechanical Engineering,87744,122479,122479,132887,140000,140000,140000,45.9,2.0,5.3
+Nawab Shah Alam Khan College of Engineering and Technology,Hyderabad,Civil Engineering,130121,130000,130000,148042,140000,140000,140000,47.7,2.3,7.2
+Sreyas Institute Of Engineering & Technology,Hyderabad,Computer Science,29665,71103,71103,75901,100403,140000,140000,59.2,4.0,8.5
+Sreyas Institute Of Engineering & Technology,Hyderabad,Artificial Intelligence,20463,39648,39648,43504,66174,116743,140000,63.4,4.6,15.7
+Sreyas Institute Of Engineering & Technology,Hyderabad,Data Science,34731,65652,65652,70765,90739,140000,140000,46.7,2.2,6.4
+Sreyas Institute Of Engineering & Technology,Hyderabad,Electronics and Communication,73361,100865,100865,110492,140000,140000,140000,42.4,2.0,4.3
+Sreyas Institute Of Engineering & Technology,Hyderabad,Electrical and Electronics,122415,130000,130000,149321,140000,140000,140000,35.9,2.2,10.7
+Sreyas Institute Of Engineering & Technology,Hyderabad,Mechanical Engineering,142807,130000,130000,145266,140000,140000,140000,49.8,2.1,5.5
+Sreyas Institute Of Engineering & Technology,Hyderabad,Civil Engineering,91044,130000,130000,140399,140000,140000,140000,49.1,2.0,4.9
+JNTUH College of Engineering Sultanpur,Sangareddy,Computer Science,32670,49186,49186,52060,66102,140000,140000,56.3,5.2,21.5
+JNTUH College of Engineering Sultanpur,Sangareddy,Artificial Intelligence,35388,56006,56006,60119,86059,140000,140000,45.7,4.4,12.7
+JNTUH College of Engineering Sultanpur,Sangareddy,Data Science,31138,70526,70526,74388,117767,140000,140000,34.7,2.0,7.5
+JNTUH College of Engineering Sultanpur,Sangareddy,Electronics and Communication,55284,100159,100159,107762,140000,140000,140000,54.7,2.0,6.8
+JNTUH College of Engineering Sultanpur,Sangareddy,Electrical and Electronics,106487,130000,130000,147662,140000,140000,140000,30.2,2.2,5.0
+JNTUH College of Engineering Sultanpur,Sangareddy,Mechanical Engineering,149911,130000,130000,140903,140000,140000,140000,42.4,2.0,4.2
+JNTUH College of Engineering Sultanpur,Sangareddy,Civil Engineering,98708,116452,116452,129630,140000,140000,140000,31.3,2.0,8.4
+Vidya Jyothi Institute of Science and Technology,Rangareddy,Computer Science,2586,15652,15652,17024,28005,50901,59070,85.7,8.5,26.5
+Vidya Jyothi Institute of Science and Technology,Rangareddy,Artificial Intelligence,3743,13205,13205,14856,18770,39976,54952,94.8,6.6,14.8
+Vidya Jyothi Institute of Science and Technology,Rangareddy,Data Science,7983,17483,17483,18405,28006,55940,64817,63.3,3.2,15.8
+Vidya Jyothi Institute of Science and Technology,Rangareddy,Electronics and Communication,4822,14871,14871,16078,22117,41126,47698,75.6,4.9,18.2
+Vidya Jyothi Institute of Science and Technology,Rangareddy,Electrical and Electronics,15537,25268,25268,28303,37100,65288,86727,71.1,6.2,28.8
+Vidya Jyothi Institute of Science and Technology,Rangareddy,Mechanical Engineering,24127,31883,31883,33945,49029,96698,115705,67.4,3.9,18.9
+Vidya Jyothi Institute of Science and Technology,Rangareddy,Civil Engineering,25493,35486,35486,39993,62430,123146,140000,58.7,3.1,7.0
+Abhinav Hi-Tech College of Engineering and Technology,Rangareddy,Computer Science,32830,48431,48431,52933,66778,140000,140000,68.7,5.2,21.7
+Abhinav Hi-Tech College of Engineering and Technology,Rangareddy,Artificial Intelligence,32558,75897,75897,86683,133805,140000,140000,57.3,4.3,21.2
+Abhinav Hi-Tech College of Engineering and Technology,Rangareddy,Data Science,43801,79780,79780,83805,134396,140000,140000,34.2,2.6,8.1
+Abhinav Hi-Tech College of Engineering and Technology,Rangareddy,Electronics and Communication,56864,78531,78531,88077,106670,140000,140000,50.2,2.0,7.8
+Abhinav Hi-Tech College of Engineering and Technology,Rangareddy,Electrical and Electronics,121606,130000,130000,144658,140000,140000,140000,36.9,2.5,10.9
+Abhinav Hi-Tech College of Engineering and Technology,Rangareddy,Mechanical Engineering,141344,130000,130000,147638,140000,140000,140000,39.9,2.6,12.7
+Abhinav Hi-Tech College of Engineering and Technology,Rangareddy,Civil Engineering,148410,130000,130000,139489,140000,140000,140000,51.3,2.6,12.1
+Joginpally B R Engineering College,Rangareddy,Computer Science,30666,72329,72329,76816,98187,140000,140000,61.2,4.1,16.2
+Joginpally B R Engineering College,Rangareddy,Artificial Intelligence,36393,73213,73213,83300,114646,140000,140000,47.4,4.6,19.6
+Joginpally B R Engineering College,Rangareddy,Data Science,32029,65700,65700,71661,112218,140000,140000,39.7,2.0,9.1
+Joginpally B R Engineering College,Rangareddy,Electronics and Communication,65558,94859,94859,104853,140000,140000,140000,39.3,2.3,9.3
+Joginpally B R Engineering College,Rangareddy,Electrical and Electronics,105937,130000,130000,146529,140000,140000,140000,36.0,2.0,7.9
+Joginpally B R Engineering College,Rangareddy,Mechanical Engineering,146750,130000,130000,138631,140000,140000,140000,45.4,2.8,6.4
+Joginpally B R Engineering College,Rangareddy,Civil Engineering,105456,130000,130000,145577,140000,140000,140000,30.3,2.4,6.8
+JB Institute of Engineering and Technology,Rangareddy,Computer Science,20674,48576,48576,51302,77961,140000,140000,62.9,5.2,21.9
+JB Institute of Engineering and Technology,Rangareddy,Artificial Intelligence,31502,62723,62723,67599,101313,140000,140000,47.0,4.3,14.4
+JB Institute of Engineering and Technology,Rangareddy,Data Science,53915,88914,88914,95969,140000,140000,140000,35.8,2.2,7.4
+JB Institute of Engineering and Technology,Rangareddy,Electronics and Communication,38487,70633,70633,78594,100172,140000,140000,51.1,2.0,8.0
+JB Institute of Engineering and Technology,Rangareddy,Electrical and Electronics,104641,127934,127934,136216,140000,140000,140000,48.3,2.3,7.3
+JB Institute of Engineering and Technology,Rangareddy,Mechanical Engineering,119757,130000,130000,147055,140000,140000,140000,52.8,2.0,9.0
+JB Institute of Engineering and Technology,Rangareddy,Civil Engineering,100095,130000,130000,137925,140000,140000,140000,34.2,2.7,13.1
+Siddhartha Institute of Technology and Sciences,Rangareddy,Computer Science,6879,12302,12302,13307,17813,34453,54065,70.4,6.6,30.0
+Siddhartha Institute of Technology and Sciences,Rangareddy,Artificial Intelligence,6429,20640,20640,22370,34396,60391,66730,76.0,6.9,15.0
+Siddhartha Institute of Technology and Sciences,Rangareddy,Data Science,14836,21264,21264,24204,34969,69951,89400,65.1,3.7,11.6
+Siddhartha Institute of Technology and Sciences,Rangareddy,Electronics and Communication,9827,17287,17287,19567,23496,60383,60564,60.3,3.2,13.0
+Siddhartha Institute of Technology and Sciences,Rangareddy,Electrical and Electronics,31819,43884,43884,49439,57502,113620,140000,69.2,4.0,8.5
+Siddhartha Institute of Technology and Sciences,Rangareddy,Mechanical Engineering,38586,51888,51888,57769,68452,140000,140000,60.0,3.5,17.0
+Siddhartha Institute of Technology and Sciences,Rangareddy,Civil Engineering,8578,12817,12817,14075,20415,41412,51252,74.8,4.5,21.2
+Lords Institute of Engineering and Technology,Rangareddy,Computer Science,20851,57509,57509,65394,77454,140000,140000,60.6,4.2,11.7
+Lords Institute of Engineering and Technology,Rangareddy,Artificial Intelligence,24175,46815,46815,53444,78730,140000,140000,69.0,4.6,20.5
+Lords Institute of Engineering and Technology,Rangareddy,Data Science,43853,65292,65292,72803,107744,140000,140000,33.5,2.8,13.3
+Lords Institute of Engineering and Technology,Rangareddy,Electronics and Communication,58917,80411,80411,91423,130432,140000,140000,54.4,2.8,13.1
+Lords Institute of Engineering and Technology,Rangareddy,Electrical and Electronics,151120,130000,130000,142864,140000,140000,140000,34.9,2.0,8.6
+Lords Institute of Engineering and Technology,Rangareddy,Mechanical Engineering,123169,130000,130000,138228,140000,140000,140000,47.6,2.9,9.5
+Lords Institute of Engineering and Technology,Rangareddy,Civil Engineering,133273,130000,130000,138940,140000,140000,140000,37.6,2.2,8.4
+AVN College of Engineering,Rangareddy,Computer Science,30424,68840,68840,76521,91909,140000,140000,46.0,5.5,26.3
+AVN College of Engineering,Rangareddy,Artificial Intelligence,31667,63251,63251,68752,88224,140000,140000,53.5,4.1,10.4
+AVN College of Engineering,Rangareddy,Data Science,46967,70648,70648,77264,124357,140000,140000,48.8,2.0,7.0
+AVN College of Engineering,Rangareddy,Electronics and Communication,55859,100385,100385,113468,140000,140000,140000,41.0,2.9,12.6
+AVN College of Engineering,Rangareddy,Electrical and Electronics,157444,130000,130000,143269,140000,140000,140000,31.0,2.0,4.9
+AVN College of Engineering,Rangareddy,Mechanical Engineering,137581,130000,130000,140153,140000,140000,140000,38.5,2.0,9.5
+AVN College of Engineering,Rangareddy,Civil Engineering,111946,130000,130000,146188,140000,140000,140000,36.5,2.9,13.6
+Visvesvaraya College of Engineering and Technology,Rangareddy,Computer Science,32539,69563,69563,78215,97167,140000,140000,56.7,4.6,10.5
+Visvesvaraya College of Engineering and Technology,Rangareddy,Artificial Intelligence,30573,57053,57053,63491,78918,140000,140000,55.1,4.8,14.7
+Visvesvaraya College of Engineering and Technology,Rangareddy,Data Science,27607,62592,62592,67566,93456,140000,140000,37.7,2.0,4.9
+Visvesvaraya College of Engineering and Technology,Rangareddy,Electronics and Communication,41664,68782,68782,72823,119025,140000,140000,41.8,2.6,9.5
+Visvesvaraya College of Engineering and Technology,Rangareddy,Electrical and Electronics,84855,112707,112707,122820,140000,140000,140000,33.2,2.0,8.3
+Visvesvaraya College of Engineering and Technology,Rangareddy,Mechanical Engineering,91073,118325,118325,129148,140000,140000,140000,44.1,2.6,9.9
+Visvesvaraya College of Engineering and Technology,Rangareddy,Civil Engineering,90417,127809,127809,145371,140000,140000,140000,31.0,2.4,10.4
+Jagruti Institute of Engineering & Technology,Rangareddy,Computer Science,24108,57972,57972,65565,93362,140000,140000,67.4,4.6,17.8
+Jagruti Institute of Engineering & Technology,Rangareddy,Artificial Intelligence,26642,52013,52013,58367,78965,140000,140000,46.8,5.2,21.2
+Jagruti Institute of Engineering & Technology,Rangareddy,Data Science,54870,90219,90219,95476,140000,140000,140000,31.0,2.2,8.3
+Jagruti Institute of Engineering & Technology,Rangareddy,Electronics and Communication,62055,82190,82190,94357,109119,140000,140000,37.7,2.0,4.5
+Jagruti Institute of Engineering & Technology,Rangareddy,Electrical and Electronics,106275,126552,126552,138766,140000,140000,140000,31.7,2.0,7.9
+Jagruti Institute of Engineering & Technology,Rangareddy,Mechanical Engineering,132953,130000,130000,148977,140000,140000,140000,33.3,2.6,5.7
+Jagruti Institute of Engineering & Technology,Rangareddy,Civil Engineering,92345,115075,115075,121888,140000,140000,140000,54.9,2.4,6.7
+Gokraju Ranjaraju Institute of Engineering and Technology,Medchal-Malkajgiri,Computer Science,20583,58984,58984,64569,99068,140000,140000,65.6,4.6,15.9
+Gokraju Ranjaraju Institute of Engineering and Technology,Medchal-Malkajgiri,Artificial Intelligence,36304,68698,68698,76971,97243,140000,140000,50.3,4.0,18.8
+Gokraju Ranjaraju Institute of Engineering and Technology,Medchal-Malkajgiri,Data Science,46354,71651,71651,77220,99230,140000,140000,37.5,2.1,6.4
+Gokraju Ranjaraju Institute of Engineering and Technology,Medchal-Malkajgiri,Electronics and Communication,77003,93574,93574,104508,138666,140000,140000,41.3,2.0,9.9
+Gokraju Ranjaraju Institute of Engineering and Technology,Medchal-Malkajgiri,Electrical and Electronics,147725,130000,130000,147528,140000,140000,140000,40.4,2.5,7.2
+Gokraju Ranjaraju Institute of Engineering and Technology,Medchal-Malkajgiri,Mechanical Engineering,89048,106715,106715,114778,140000,140000,140000,40.8,2.0,7.5
+Gokraju Ranjaraju Institute of Engineering and Technology,Medchal-Malkajgiri,Civil Engineering,117553,130000,130000,146715,140000,140000,140000,43.5,2.8,8.5
+St. Martins Engineering College,Rangareddy,Computer Science,36303,72270,72270,76106,121715,140000,140000,58.6,4.7,20.4
+St. Martins Engineering College,Rangareddy,Artificial Intelligence,25328,42288,42288,46262,67317,114633,140000,59.7,4.5,16.4
+St. Martins Engineering College,Rangareddy,Data Science,50546,87035,87035,92501,135636,140000,140000,35.9,2.2,8.5
+St. Martins Engineering College,Rangareddy,Electronics and Communication,81949,117538,117538,127425,140000,140000,140000,38.2,2.1,4.8
+St. Martins Engineering College,Rangareddy,Electrical and Electronics,86158,128142,128142,147194,140000,140000,140000,34.8,2.0,5.4
+St. Martins Engineering College,Rangareddy,Mechanical Engineering,84071,103998,103998,112829,140000,140000,140000,52.9,2.6,6.2
+St. Martins Engineering College,Rangareddy,Civil Engineering,111484,130000,130000,139155,140000,140000,140000,48.9,2.0,8.4
+Malla Reddy Engineering College,Medchal-Malkajgiri,Computer Science,32517,52819,52819,60636,70033,140000,140000,67.7,4.2,8.9
+Malla Reddy Engineering College,Medchal-Malkajgiri,Artificial Intelligence,36755,72948,72948,76902,121741,140000,140000,45.2,4.1,16.8
+Malla Reddy Engineering College,Medchal-Malkajgiri,Data Science,42285,66767,66767,75321,92385,140000,140000,35.2,2.8,10.6
+Malla Reddy Engineering College,Medchal-Malkajgiri,Electronics and Communication,60368,90212,90212,97393,139083,140000,140000,41.8,2.5,8.8
+Malla Reddy Engineering College,Medchal-Malkajgiri,Electrical and Electronics,78496,115711,115711,128878,140000,140000,140000,53.4,2.1,9.6
+Malla Reddy Engineering College,Medchal-Malkajgiri,Mechanical Engineering,107694,124118,124118,137708,140000,140000,140000,37.5,2.3,7.1
+Malla Reddy Engineering College,Medchal-Malkajgiri,Civil Engineering,91460,127020,127020,142438,140000,140000,140000,30.7,2.2,5.5
+Hyderabad Institute of Technology and Management,Medchal-Malkajgiri,Computer Science,8990,18871,18871,19947,27736,49784,82057,71.7,6.9,24.2
+Hyderabad Institute of Technology and Management,Medchal-Malkajgiri,Artificial Intelligence,4227,18618,18618,21044,33153,46741,73135,93.8,8.5,27.9
+Hyderabad Institute of Technology and Management,Medchal-Malkajgiri,Data Science,15794,19431,19431,21807,31663,63609,66338,57.4,3.2,9.4
+Hyderabad Institute of Technology and Management,Medchal-Malkajgiri,Electronics and Communication,13292,17518,17518,19293,27956,53802,61982,55.3,3.4,16.4
+Hyderabad Institute of Technology and Management,Medchal-Malkajgiri,Electrical and Electronics,14135,18305,18305,19221,29908,58056,69972,73.0,6.3,29.2
+Hyderabad Institute of Technology and Management,Medchal-Malkajgiri,Mechanical Engineering,15152,18262,18262,20471,27786,49645,62794,79.7,5.6,11.7
+Hyderabad Institute of Technology and Management,Medchal-Malkajgiri,Civil Engineering,13016,21494,21494,24036,36819,70519,91576,76.3,4.6,13.5
+CMR Institute Of Technology,Medchal-Malkajgiri,Computer Science,25949,45448,45448,48804,60176,120013,140000,45.9,4.8,21.9
+CMR Institute Of Technology,Medchal-Malkajgiri,Artificial Intelligence,40147,83676,83676,93802,128783,140000,140000,62.7,4.9,12.0
+CMR Institute Of Technology,Medchal-Malkajgiri,Data Science,29734,54840,54840,58841,86814,140000,140000,43.2,2.0,8.0
+CMR Institute Of Technology,Medchal-Malkajgiri,Electronics and Communication,53880,98824,98824,109247,135147,140000,140000,37.6,2.7,6.7
+CMR Institute Of Technology,Medchal-Malkajgiri,Electrical and Electronics,149230,130000,130000,143521,140000,140000,140000,31.2,2.9,6.8
+CMR Institute Of Technology,Medchal-Malkajgiri,Mechanical Engineering,108487,130000,130000,138110,140000,140000,140000,48.4,2.0,9.7
+CMR Institute Of Technology,Medchal-Malkajgiri,Civil Engineering,157846,130000,130000,142529,140000,140000,140000,30.3,2.9,12.9
+CMR College Of Engineering & Technology,Medchal-Malkajgiri,Computer Science,35865,75310,75310,81233,109761,140000,140000,54.1,5.0,15.5
+CMR College Of Engineering & Technology,Medchal-Malkajgiri,Artificial Intelligence,41810,64746,64746,69970,107652,140000,140000,48.7,4.6,21.8
+CMR College Of Engineering & Technology,Medchal-Malkajgiri,Data Science,46642,76060,76060,80562,131132,140000,140000,38.1,2.0,6.0
+CMR College Of Engineering & Technology,Medchal-Malkajgiri,Electronics and Communication,63791,85429,85429,94961,119827,140000,140000,37.5,3.0,13.0
+CMR College Of Engineering & Technology,Medchal-Malkajgiri,Electrical and Electronics,87483,119217,119217,127057,140000,140000,140000,47.6,2.1,4.6
+CMR College Of Engineering & Technology,Medchal-Malkajgiri,Mechanical Engineering,149091,130000,130000,141293,140000,140000,140000,49.4,2.1,5.0
+CMR College Of Engineering & Technology,Medchal-Malkajgiri,Civil Engineering,130006,130000,130000,142574,140000,140000,140000,41.5,2.9,6.9
+Maheshwara College of Engineering,Rangareddy,Computer Science,31401,59123,59123,66767,88838,140000,140000,62.6,4.6,14.8
+Maheshwara College of Engineering,Rangareddy,Artificial Intelligence,26386,59875,59875,66836,78268,140000,140000,47.7,4.6,11.8
+Maheshwara College of Engineering,Rangareddy,Data Science,57961,85965,85965,93711,140000,140000,140000,48.9,2.4,12.0
+Maheshwara College of Engineering,Rangareddy,Electronics and Communication,38802,82378,82378,93315,116491,140000,140000,49.7,2.8,8.6
+Maheshwara College of Engineering,Rangareddy,Electrical and Electronics,152102,130000,130000,139462,140000,140000,140000,52.2,2.0,4.2
+Maheshwara College of Engineering,Rangareddy,Mechanical Engineering,98900,127061,127061,139121,140000,140000,140000,41.7,2.0,5.3
+Maheshwara College of Engineering,Rangareddy,Civil Engineering,142852,130000,130000,147796,140000,140000,140000,31.1,2.0,8.6
+Sphoorthy Engineering College,Rangareddy,Computer Science,23521,57498,57498,62800,75878,140000,140000,68.4,4.8,14.2
+Sphoorthy Engineering College,Rangareddy,Artificial Intelligence,35810,53598,53598,58986,82434,140000,140000,59.9,5.4,23.4
+Sphoorthy Engineering College,Rangareddy,Data Science,31733,49199,49199,53540,71307,140000,140000,52.6,2.0,7.0
+Sphoorthy Engineering College,Rangareddy,Electronics and Communication,40861,73440,73440,78320,125347,140000,140000,36.3,2.0,8.1
+Sphoorthy Engineering College,Rangareddy,Electrical and Electronics,80267,97179,97179,108492,136906,140000,140000,40.0,2.0,7.5
+Sphoorthy Engineering College,Rangareddy,Mechanical Engineering,125059,130000,130000,143978,140000,140000,140000,50.4,2.4,6.1
+Sphoorthy Engineering College,Rangareddy,Civil Engineering,167325,130000,130000,138766,140000,140000,140000,45.5,2.0,9.8
+AUCE - Andhra University College of Engineering,Visakhapatnam,Computer Science,826,3724,3724,4149,6587,12036,16700,98.0,9.4,46.6
+AUCE - Andhra University College of Engineering,Visakhapatnam,Artificial Intelligence,758,2933,2933,3089,4709,7971,11677,95.2,9.4,32.4
+AUCE - Andhra University College of Engineering,Visakhapatnam,Data Science,874,3508,3508,3817,6056,9190,11793,84.6,7.2,15.8
+AUCE - Andhra University College of Engineering,Visakhapatnam,Electronics and Communication,2548,4459,4459,4753,5873,14069,14721,85.3,7.5,23.7
+AUCE - Andhra University College of Engineering,Visakhapatnam,Electrical and Electronics,2930,4749,4749,4988,6806,16515,14257,84.3,6.1,22.9
+AUCE - Andhra University College of Engineering,Visakhapatnam,Mechanical Engineering,3898,5580,5580,6029,7834,14251,22316,82.6,7.1,28.1
+AUCE - Andhra University College of Engineering,Visakhapatnam,Civil Engineering,3637,5838,5838,6561,9675,17785,21932,84.1,6.9,27.1
+GITAM University,Visakhapatnam,Computer Science,2769,16149,16149,18235,28961,48856,60743,98.1,9.8,36.1
+GITAM University,Visakhapatnam,Artificial Intelligence,1960,9542,9542,10653,13276,30188,29582,91.1,8.7,27.7
+GITAM University,Visakhapatnam,Data Science,3292,10579,10579,11193,13892,36061,42776,78.2,9.0,20.0
+GITAM University,Visakhapatnam,Electronics and Communication,3949,17098,17098,18967,22297,51978,67081,77.1,6.3,21.4
+GITAM University,Visakhapatnam,Electrical and Electronics,9376,22387,22387,23976,36649,72791,69075,81.6,6.5,15.0
+GITAM University,Visakhapatnam,Mechanical Engineering,11937,15893,15893,16785,23036,44827,52184,82.0,6.9,27.5
+GITAM University,Visakhapatnam,Civil Engineering,6861,15867,15867,17900,20675,41600,52464,80.5,8.8,22.8
+GVPCE - Gayatri Vidya Parishad College of Engineering,Visakhapatnam,Computer Science,9530,18986,18986,20656,28296,63427,79303,73.1,5.9,19.1
+GVPCE - Gayatri Vidya Parishad College of Engineering,Visakhapatnam,Artificial Intelligence,10285,23556,23556,26364,37258,65550,105930,81.1,6.2,23.0
+GVPCE - Gayatri Vidya Parishad College of Engineering,Visakhapatnam,Data Science,9670,21808,21808,23788,37432,74809,72627,65.5,4.1,8.7
+GVPCE - Gayatri Vidya Parishad College of Engineering,Visakhapatnam,Electronics and Communication,16950,23525,23525,25348,32985,68898,79121,58.5,3.1,14.9
+GVPCE - Gayatri Vidya Parishad College of Engineering,Visakhapatnam,Electrical and Electronics,22907,29617,29617,31097,42059,84090,110402,68.6,3.6,10.7
+GVPCE - Gayatri Vidya Parishad College of Engineering,Visakhapatnam,Mechanical Engineering,9174,22435,22435,25383,29236,71466,88865,73.7,5.3,23.9
+GVPCE - Gayatri Vidya Parishad College of Engineering,Visakhapatnam,Civil Engineering,12768,24043,24043,27564,34204,83774,74843,71.6,6.5,19.1
+ANITS - ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES,Visakhapatnam,Computer Science,8319,13943,13943,15301,18502,48731,56487,77.7,6.7,23.2
+ANITS - ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES,Visakhapatnam,Artificial Intelligence,7385,16293,16293,17530,23075,42935,71172,79.5,6.4,28.2
+ANITS - ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES,Visakhapatnam,Data Science,4815,15450,15450,17454,27457,48270,56150,73.1,5.9,14.2
+ANITS - ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES,Visakhapatnam,Electronics and Communication,23464,37289,37289,40734,60606,129664,139284,58.1,4.4,20.9
+ANITS - ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES,Visakhapatnam,Electrical and Electronics,44319,49659,49659,55150,87464,131711,140000,69.7,4.1,13.3
+ANITS - ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES,Visakhapatnam,Mechanical Engineering,12577,17333,17333,19238,29190,49271,72367,75.6,6.5,22.1
+ANITS - ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES,Visakhapatnam,Civil Engineering,30332,40694,40694,45053,70074,114836,140000,62.6,3.2,11.7
+NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology,Visakhapatnam,Computer Science,9604,21437,21437,24483,36219,62269,84656,70.7,6.0,13.7
+NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology,Visakhapatnam,Artificial Intelligence,3447,10352,10352,11704,15626,29434,46474,90.9,7.1,31.6
+NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology,Visakhapatnam,Data Science,15102,25727,25727,29252,38264,84351,92245,61.3,4.2,19.0
+NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology,Visakhapatnam,Electronics and Communication,23796,34945,34945,39802,57527,90720,140000,56.5,4.5,11.7
+NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology,Visakhapatnam,Electrical and Electronics,51505,62360,62360,66909,95661,140000,140000,63.7,4.1,16.3
+NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology,Visakhapatnam,Mechanical Engineering,12607,15058,15058,17126,26699,46699,64452,71.6,4.4,13.0
+NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology,Visakhapatnam,Civil Engineering,10786,22321,22321,24817,34105,65970,93404,74.0,5.1,15.3
+Raghu Engineering College,Visakhapatnam,Computer Science,9480,23219,23219,24596,41525,60753,88098,80.8,6.1,16.0
+Raghu Engineering College,Visakhapatnam,Artificial Intelligence,2659,13041,13041,13739,17748,36280,44521,90.3,8.6,41.9
+Raghu Engineering College,Visakhapatnam,Data Science,17325,32031,32031,33771,48337,91926,109287,62.1,3.1,7.5
+Raghu Engineering College,Visakhapatnam,Electronics and Communication,11197,24474,24474,27152,35189,80070,80407,57.2,4.4,18.2
+Raghu Engineering College,Visakhapatnam,Electrical and Electronics,14245,25940,25940,27587,45734,72621,105365,77.8,4.5,15.3
+Raghu Engineering College,Visakhapatnam,Mechanical Engineering,10622,13111,13111,14500,18032,41681,52956,75.1,6.4,30.6
+Raghu Engineering College,Visakhapatnam,Civil Engineering,10238,13837,13837,15908,23662,41141,52876,79.3,6.1,18.9
+Raghu Institute of Technology,Visakhapatnam,Computer Science,9807,21917,21917,23788,29901,68463,95677,82.2,6.0,26.0
+Raghu Institute of Technology,Visakhapatnam,Artificial Intelligence,10591,19710,19710,22489,27693,63423,66679,70.9,6.2,24.2
+Raghu Institute of Technology,Visakhapatnam,Data Science,12260,15278,15278,17551,26080,45585,66951,61.3,4.4,9.2
+Raghu Institute of Technology,Visakhapatnam,Electronics and Communication,20368,23383,23383,25384,31910,75085,88843,63.7,4.3,15.6
+Raghu Institute of Technology,Visakhapatnam,Electrical and Electronics,11445,22825,22825,26053,33179,68741,102069,74.8,5.1,22.5
+Raghu Institute of Technology,Visakhapatnam,Mechanical Engineering,21541,25896,25896,27323,37758,86087,92090,55.7,4.2,8.8
+Raghu Institute of Technology,Visakhapatnam,Civil Engineering,41013,50383,50383,55633,74850,140000,140000,64.0,3.3,15.0
+VIIT - Vignan's Institute of Information Technology,Visakhapatnam,Computer Science,2557,9891,9891,10551,15368,32498,40557,92.1,8.8,23.1
+VIIT - Vignan's Institute of Information Technology,Visakhapatnam,Artificial Intelligence,2606,14664,14664,16370,21214,39916,63726,88.4,8.4,41.1
+VIIT - Vignan's Institute of Information Technology,Visakhapatnam,Data Science,10582,16204,16204,17580,22478,52377,53434,69.3,4.5,9.3
+VIIT - Vignan's Institute of Information Technology,Visakhapatnam,Electronics and Communication,7151,12103,12103,13848,17272,35934,50922,75.2,4.3,13.8
+VIIT - Vignan's Institute of Information Technology,Visakhapatnam,Electrical and Electronics,32616,45245,45245,49944,72576,140000,140000,62.1,4.1,10.7
+VIIT - Vignan's Institute of Information Technology,Visakhapatnam,Mechanical Engineering,14475,17424,17424,19655,29855,57665,52355,76.8,4.7,14.3
+VIIT - Vignan's Institute of Information Technology,Visakhapatnam,Civil Engineering,10856,24740,24740,26942,39475,74451,99325,74.7,4.5,20.9
+VIEW - Vignan's Institute of Engineering for Women,Visakhapatnam,Computer Science,4166,9520,9520,10101,15930,25487,42013,94.8,8.9,32.2
+VIEW - Vignan's Institute of Engineering for Women,Visakhapatnam,Artificial Intelligence,10480,13160,13160,14287,19877,42874,49412,84.0,5.7,24.0
+VIEW - Vignan's Institute of Engineering for Women,Visakhapatnam,Data Science,8225,14731,14731,16844,22630,44455,59647,58.8,3.7,11.0
+VIEW - Vignan's Institute of Engineering for Women,Visakhapatnam,Electronics and Communication,5575,13379,13379,14143,19808,36645,46094,79.1,5.1,15.2
+VIEW - Vignan's Institute of Engineering for Women,Visakhapatnam,Electrical and Electronics,26037,31506,31506,33892,55177,90640,110797,55.7,3.5,12.3
+VIEW - Vignan's Institute of Engineering for Women,Visakhapatnam,Mechanical Engineering,14948,18147,18147,19383,30102,59485,72330,73.8,4.5,11.4
+VIEW - Vignan's Institute of Engineering for Women,Visakhapatnam,Civil Engineering,42535,49792,49792,55081,72569,140000,140000,62.1,4.1,10.6
+Avanthi Institute of Engineering and Technology,Visakhapatnam,Computer Science,29594,57565,57565,65036,85315,140000,140000,53.9,5.2,24.9
+Avanthi Institute of Engineering and Technology,Visakhapatnam,Artificial Intelligence,34973,55380,55380,58595,97248,140000,140000,66.1,5.2,17.5
+Avanthi Institute of Engineering and Technology,Visakhapatnam,Data Science,49555,84178,84178,90176,124666,140000,140000,33.4,2.0,8.1
+Avanthi Institute of Engineering and Technology,Visakhapatnam,Electronics and Communication,43719,87221,87221,98582,126095,140000,140000,40.9,2.7,8.3
+Avanthi Institute of Engineering and Technology,Visakhapatnam,Electrical and Electronics,73855,109000,109000,119897,140000,140000,140000,32.8,2.5,6.5
+Avanthi Institute of Engineering and Technology,Visakhapatnam,Mechanical Engineering,116865,130000,130000,143196,140000,140000,140000,36.1,2.6,10.3
+Avanthi Institute of Engineering and Technology,Visakhapatnam,Civil Engineering,152991,130000,130000,144451,140000,140000,140000,46.1,2.3,8.8
+Baba Institute of Technology and Sciences (BITS Vizag),Visakhapatnam,Computer Science,22861,46882,46882,49780,80728,136016,140000,52.2,4.7,14.5
+Baba Institute of Technology and Sciences (BITS Vizag),Visakhapatnam,Artificial Intelligence,29760,45883,45883,51031,74544,121686,140000,52.9,5.2,18.2
+Baba Institute of Technology and Sciences (BITS Vizag),Visakhapatnam,Data Science,46739,73321,73321,79186,119505,140000,140000,49.2,2.0,4.2
+Baba Institute of Technology and Sciences (BITS Vizag),Visakhapatnam,Electronics and Communication,37799,55045,55045,61106,86610,140000,140000,33.9,2.0,7.5
+Baba Institute of Technology and Sciences (BITS Vizag),Visakhapatnam,Electrical and Electronics,148349,130000,130000,144496,140000,140000,140000,32.2,2.0,9.4
+Baba Institute of Technology and Sciences (BITS Vizag),Visakhapatnam,Mechanical Engineering,120448,130000,130000,140448,140000,140000,140000,41.2,2.2,8.2
+Baba Institute of Technology and Sciences (BITS Vizag),Visakhapatnam,Civil Engineering,103804,130000,130000,147793,140000,140000,140000,50.8,2.7,12.9
+Sanketika Institute of Technology and Management,Visakhapatnam,Computer Science,33070,54244,54244,58416,84228,140000,140000,45.4,4.1,12.5
+Sanketika Institute of Technology and Management,Visakhapatnam,Artificial Intelligence,27431,47929,47929,53459,85331,135914,140000,49.2,4.4,11.6
+Sanketika Institute of Technology and Management,Visakhapatnam,Data Science,41025,75851,75851,82009,110441,140000,140000,40.6,2.1,9.8
+Sanketika Institute of Technology and Management,Visakhapatnam,Electronics and Communication,60915,100899,100899,110094,137725,140000,140000,52.5,2.5,11.4
+Sanketika Institute of Technology and Management,Visakhapatnam,Electrical and Electronics,82922,102283,102283,109644,140000,140000,140000,37.4,2.0,7.9
+Sanketika Institute of Technology and Management,Visakhapatnam,Mechanical Engineering,150171,130000,130000,140690,140000,140000,140000,49.6,2.5,6.2
+Sanketika Institute of Technology and Management,Visakhapatnam,Civil Engineering,142930,130000,130000,143206,140000,140000,140000,31.5,2.2,6.8
+Sanketika Vidya Parishad Engineering College,Visakhapatnam,Computer Science,32156,54667,54667,59347,93528,140000,140000,65.3,4.3,9.9
+Sanketika Vidya Parishad Engineering College,Visakhapatnam,Artificial Intelligence,35789,76367,76367,82675,128817,140000,140000,64.2,4.7,10.5
+Sanketika Vidya Parishad Engineering College,Visakhapatnam,Data Science,46171,87683,87683,99922,140000,140000,140000,43.7,2.0,4.0
+Sanketika Vidya Parishad Engineering College,Visakhapatnam,Electronics and Communication,59429,83830,83830,90143,113020,140000,140000,48.8,2.4,9.5
+Sanketika Vidya Parishad Engineering College,Visakhapatnam,Electrical and Electronics,125732,130000,130000,143087,140000,140000,140000,30.2,2.5,7.4
+Sanketika Vidya Parishad Engineering College,Visakhapatnam,Mechanical Engineering,167155,130000,130000,147980,140000,140000,140000,43.6,3.0,13.8
+Sanketika Vidya Parishad Engineering College,Visakhapatnam,Civil Engineering,146041,130000,130000,138402,140000,140000,140000,42.1,2.9,11.0
+Viswanadha Institute of Technology and Management,Visakhapatnam,Computer Science,26155,48277,48277,52968,84199,140000,140000,49.1,4.2,15.2
+Viswanadha Institute of Technology and Management,Visakhapatnam,Artificial Intelligence,35085,72431,72431,77613,104881,140000,140000,46.2,4.0,16.2
+Viswanadha Institute of Technology and Management,Visakhapatnam,Data Science,51751,96196,96196,108863,140000,140000,140000,33.6,2.0,5.0
+Viswanadha Institute of Technology and Management,Visakhapatnam,Electronics and Communication,47607,80166,80166,89684,110685,140000,140000,40.0,2.1,6.1
+Viswanadha Institute of Technology and Management,Visakhapatnam,Electrical and Electronics,123619,130000,130000,142560,140000,140000,140000,43.5,2.3,9.0
+Viswanadha Institute of Technology and Management,Visakhapatnam,Mechanical Engineering,113292,130000,130000,138850,140000,140000,140000,40.2,2.0,7.4
+Viswanadha Institute of Technology and Management,Visakhapatnam,Civil Engineering,106625,125630,125630,132170,140000,140000,140000,35.2,2.1,9.0
+Wellfare Institute of Science Technology and Management,Visakhapatnam,Computer Science,25107,61551,61551,70155,86814,140000,140000,68.1,4.5,11.1
+Wellfare Institute of Science Technology and Management,Visakhapatnam,Artificial Intelligence,33096,62694,62694,70807,103202,140000,140000,66.3,5.3,13.0
+Wellfare Institute of Science Technology and Management,Visakhapatnam,Data Science,37626,66404,66404,74543,111784,140000,140000,31.8,2.1,5.4
+Wellfare Institute of Science Technology and Management,Visakhapatnam,Electronics and Communication,81149,124388,124388,141608,140000,140000,140000,34.1,2.9,11.2
+Wellfare Institute of Science Technology and Management,Visakhapatnam,Electrical and Electronics,123405,130000,130000,146810,140000,140000,140000,33.6,2.0,6.9
+Wellfare Institute of Science Technology and Management,Visakhapatnam,Mechanical Engineering,92933,130000,130000,145823,140000,140000,140000,41.7,2.0,6.2
+Wellfare Institute of Science Technology and Management,Visakhapatnam,Civil Engineering,144841,130000,130000,144544,140000,140000,140000,44.6,2.6,12.2
+Sai Ganapathi Engineering College,Visakhapatnam,Computer Science,40035,75316,75316,83180,132827,140000,140000,67.3,5.3,16.9
+Sai Ganapathi Engineering College,Visakhapatnam,Artificial Intelligence,40067,82083,82083,88599,133902,140000,140000,66.4,4.1,8.8
+Sai Ganapathi Engineering College,Visakhapatnam,Data Science,28113,68155,68155,77604,109357,140000,140000,43.8,2.7,5.4
+Sai Ganapathi Engineering College,Visakhapatnam,Electronics and Communication,42029,79494,79494,90416,107140,140000,140000,45.0,2.8,5.8
+Sai Ganapathi Engineering College,Visakhapatnam,Electrical and Electronics,104949,130000,130000,147284,140000,140000,140000,32.3,2.2,4.7
+Sai Ganapathi Engineering College,Visakhapatnam,Mechanical Engineering,95864,117538,117538,129020,140000,140000,140000,46.9,2.8,6.4
+Sai Ganapathi Engineering College,Visakhapatnam,Civil Engineering,113216,130000,130000,146373,140000,140000,140000,48.7,2.5,9.3
+Pydah College of Engineering and Technology,Visakhapatnam,Computer Science,35538,50616,50616,56523,70729,140000,140000,47.3,4.9,17.4
+Pydah College of Engineering and Technology,Visakhapatnam,Artificial Intelligence,39116,83095,83095,88070,126754,140000,140000,55.2,4.8,12.6
+Pydah College of Engineering and Technology,Visakhapatnam,Data Science,48309,65405,65405,69955,109513,140000,140000,36.7,2.3,6.4
+Pydah College of Engineering and Technology,Visakhapatnam,Electronics and Communication,60246,87281,87281,95718,138653,140000,140000,47.9,2.0,6.7
+Pydah College of Engineering and Technology,Visakhapatnam,Electrical and Electronics,97340,130000,130000,143503,140000,140000,140000,47.3,3.0,8.0
+Pydah College of Engineering and Technology,Visakhapatnam,Mechanical Engineering,144750,130000,130000,148367,140000,140000,140000,39.5,2.0,8.1
+Pydah College of Engineering and Technology,Visakhapatnam,Civil Engineering,133886,130000,130000,142285,140000,140000,140000,47.4,2.8,12.7
+Al Ameer College of Engineering and Information Technology,Visakhapatnam,Computer Science,25944,57765,57765,64188,102689,140000,140000,66.2,4.1,11.1
+Al Ameer College of Engineering and Information Technology,Visakhapatnam,Artificial Intelligence,21323,51135,51135,56222,70575,140000,140000,59.7,5.2,16.1
+Al Ameer College of Engineering and Information Technology,Visakhapatnam,Data Science,28181,64519,64519,70168,84786,140000,140000,45.2,2.0,6.8
+Al Ameer College of Engineering and Information Technology,Visakhapatnam,Electronics and Communication,82371,104450,104450,113329,140000,140000,140000,42.6,2.0,7.2
+Al Ameer College of Engineering and Information Technology,Visakhapatnam,Electrical and Electronics,147777,130000,130000,147154,140000,140000,140000,51.0,2.8,6.0
+Al Ameer College of Engineering and Information Technology,Visakhapatnam,Mechanical Engineering,104917,128519,128519,143420,140000,140000,140000,42.5,2.2,5.3
+Al Ameer College of Engineering and Information Technology,Visakhapatnam,Civil Engineering,165306,130000,130000,140548,140000,140000,140000,43.5,2.0,8.3
+Indian Institute of Petroleum and Energy,Visakhapatnam,Computer Science,883,1938,1938,2047,2644,5480,8177,98.0,10.1,43.9
+Indian Institute of Petroleum and Energy,Visakhapatnam,Artificial Intelligence,534,3429,3429,3734,4721,9449,12497,97.4,9.5,24.0
+Indian Institute of Petroleum and Energy,Visakhapatnam,Data Science,1446,4122,4122,4460,7250,13301,13890,80.3,6.4,20.3
+Indian Institute of Petroleum and Energy,Visakhapatnam,Electronics and Communication,2864,4165,4165,4789,7425,10718,15732,80.7,8.9,34.4
+Indian Institute of Petroleum and Energy,Visakhapatnam,Electrical and Electronics,3629,5230,5230,5723,8129,16357,19409,80.8,8.0,33.1
+Indian Institute of Petroleum and Energy,Visakhapatnam,Mechanical Engineering,4904,6638,6638,6999,9325,19599,29068,76.1,6.9,21.7
+Indian Institute of Petroleum and Energy,Visakhapatnam,Civil Engineering,5691,7072,7072,8070,9879,20232,27229,82.0,6.9,18.5
+Visakha Institute of Engineering and Technology,Visakhapatnam,Computer Science,26373,62986,62986,70808,88120,140000,140000,56.4,5.2,11.1
+Visakha Institute of Engineering and Technology,Visakhapatnam,Artificial Intelligence,24545,55990,55990,58815,74381,140000,140000,51.7,4.7,18.9
+Visakha Institute of Engineering and Technology,Visakhapatnam,Data Science,45200,84723,84723,94177,118558,140000,140000,34.1,2.4,10.4
+Visakha Institute of Engineering and Technology,Visakhapatnam,Electronics and Communication,41998,74066,74066,81931,133171,140000,140000,44.2,2.1,5.7
+Visakha Institute of Engineering and Technology,Visakhapatnam,Electrical and Electronics,152319,130000,130000,146990,140000,140000,140000,52.9,2.0,9.0
+Visakha Institute of Engineering and Technology,Visakhapatnam,Mechanical Engineering,116096,130000,130000,143383,140000,140000,140000,39.1,2.7,6.0
+Visakha Institute of Engineering and Technology,Visakhapatnam,Civil Engineering,97932,129057,129057,143633,140000,140000,140000,38.9,2.6,10.7
+Sri Chaitanya Engineering College,Visakhapatnam,Computer Science,32639,74678,74678,82866,117050,140000,140000,67.4,4.1,8.8
+Sri Chaitanya Engineering College,Visakhapatnam,Artificial Intelligence,22714,40434,40434,43965,53935,137299,140000,61.7,4.9,18.8
+Sri Chaitanya Engineering College,Visakhapatnam,Data Science,44746,85727,85727,92926,117266,140000,140000,31.7,2.0,5.4
+Sri Chaitanya Engineering College,Visakhapatnam,Electronics and Communication,70047,112671,112671,119887,140000,140000,140000,54.3,2.8,13.6
+Sri Chaitanya Engineering College,Visakhapatnam,Electrical and Electronics,93503,117930,117930,127770,140000,140000,140000,54.9,2.8,13.1
+Sri Chaitanya Engineering College,Visakhapatnam,Mechanical Engineering,120303,130000,130000,136887,140000,140000,140000,53.0,2.0,5.2
+Sri Chaitanya Engineering College,Visakhapatnam,Civil Engineering,105403,126066,126066,134487,140000,140000,140000,53.6,2.8,13.9
+ASK College of Technology & Management,Visakhapatnam,Computer Science,37954,60018,60018,66760,94716,140000,140000,56.1,5.2,19.9
+ASK College of Technology & Management,Visakhapatnam,Artificial Intelligence,26909,54189,54189,56979,85521,140000,140000,53.8,4.5,17.9
+ASK College of Technology & Management,Visakhapatnam,Data Science,48965,87122,87122,94475,129619,140000,140000,44.5,2.2,6.7
+ASK College of Technology & Management,Visakhapatnam,Electronics and Communication,56244,78463,78463,86463,130362,140000,140000,48.6,2.4,9.3
+ASK College of Technology & Management,Visakhapatnam,Electrical and Electronics,101503,123155,123155,133006,140000,140000,140000,48.2,3.0,8.8
+ASK College of Technology & Management,Visakhapatnam,Mechanical Engineering,154989,130000,130000,139782,140000,140000,140000,39.5,3.0,12.5
+ASK College of Technology & Management,Visakhapatnam,Civil Engineering,110208,130000,130000,137797,140000,140000,140000,52.4,2.1,10.4
+Lendi Institute of Engineering and Technology,Visakhapatnam,Computer Science,10265,14101,14101,15918,21090,42233,56119,80.5,6.6,25.3
+Lendi Institute of Engineering and Technology,Visakhapatnam,Artificial Intelligence,8848,17079,17079,19177,30108,43477,68601,71.3,6.1,18.0
+Lendi Institute of Engineering and Technology,Visakhapatnam,Data Science,3066,12518,12518,13872,20272,32684,48711,78.5,4.7,15.7
+Lendi Institute of Engineering and Technology,Visakhapatnam,Electronics and Communication,7203,20510,20510,22774,28087,67849,79336,77.5,5.7,21.6
+Lendi Institute of Engineering and Technology,Visakhapatnam,Electrical and Electronics,32844,37225,37225,41262,64906,127335,140000,64.2,3.8,10.7
+Lendi Institute of Engineering and Technology,Visakhapatnam,Mechanical Engineering,16336,26025,26025,27915,39887,85774,89010,79.0,5.9,21.3
+Lendi Institute of Engineering and Technology,Visakhapatnam,Civil Engineering,24119,31560,31560,33201,41347,105951,136127,69.7,4.2,17.3
+JNTUK - Jawaharlal Nehru Technological University,Kakinada,Computer Science,856,3332,3332,3710,5085,9863,13804,99.0,10.8,25.4
+JNTUK - Jawaharlal Nehru Technological University,Kakinada,Artificial Intelligence,937,2658,2658,2831,3536,8412,10728,95.0,8.8,35.8
+JNTUK - Jawaharlal Nehru Technological University,Kakinada,Data Science,1126,2595,2595,2797,3875,8638,11190,77.4,6.4,27.7
+JNTUK - Jawaharlal Nehru Technological University,Kakinada,Electronics and Communication,2564,5407,5407,6164,7513,15435,16332,77.9,7.9,33.2
+JNTUK - Jawaharlal Nehru Technological University,Kakinada,Electrical and Electronics,5245,7958,7958,8445,13899,21898,29150,76.2,8.1,17.3
+JNTUK - Jawaharlal Nehru Technological University,Kakinada,Mechanical Engineering,5130,6750,6750,7532,10510,17574,20659,84.9,7.3,24.4
+JNTUK - Jawaharlal Nehru Technological University,Kakinada,Civil Engineering,2844,4092,4092,4509,5999,12564,15847,80.6,8.1,34.8
+SRKR Engineering College,Bhimavaram,Computer Science,2150,5398,5398,6091,8276,17780,17877,87.9,8.7,28.2
+SRKR Engineering College,Bhimavaram,Artificial Intelligence,5243,13232,13232,14703,20277,34384,51728,73.5,6.2,14.8
+SRKR Engineering College,Bhimavaram,Data Science,7512,12305,12305,14002,16631,42084,44899,57.5,3.1,6.6
+SRKR Engineering College,Bhimavaram,Electronics and Communication,7024,18589,18589,21352,32189,54177,66955,71.8,4.9,12.5
+SRKR Engineering College,Bhimavaram,Electrical and Electronics,40594,54648,54648,57539,91163,140000,140000,69.5,3.7,11.5
+SRKR Engineering College,Bhimavaram,Mechanical Engineering,9886,19576,19576,22499,32550,66258,75448,78.3,5.0,13.4
+SRKR Engineering College,Bhimavaram,Civil Engineering,12272,16434,16434,17667,25159,55818,61302,73.5,4.1,13.9
+Pragati Engineering College,Kakinada,Computer Science,2051,9694,9694,10299,14850,33126,42650,94.9,8.3,27.3
+Pragati Engineering College,Kakinada,Artificial Intelligence,3082,10872,10872,12182,18985,31788,47585,89.9,8.6,34.2
+Pragati Engineering College,Kakinada,Data Science,4720,8162,8162,8665,13525,27494,32039,79.8,4.1,10.3
+Pragati Engineering College,Kakinada,Electronics and Communication,25831,31368,31368,33356,53516,106966,111518,56.2,3.9,8.2
+Pragati Engineering College,Kakinada,Electrical and Electronics,12271,20459,20459,22219,33442,61251,69884,78.1,5.8,21.3
+Pragati Engineering College,Kakinada,Mechanical Engineering,37943,48617,48617,55701,68522,130958,140000,59.8,3.8,13.2
+Pragati Engineering College,Kakinada,Civil Engineering,24112,33819,33819,37228,44105,111508,117728,66.7,3.0,9.2
+VR Siddhartha Engineering College,Vijayawada,Computer Science,7679,15526,15526,17399,25716,50205,56297,72.8,5.9,21.4
+VR Siddhartha Engineering College,Vijayawada,Artificial Intelligence,10497,21902,21902,23594,37440,71731,81287,83.5,6.9,18.4
+VR Siddhartha Engineering College,Vijayawada,Data Science,7986,14670,14670,16457,19206,38741,44315,58.3,3.2,12.7
+VR Siddhartha Engineering College,Vijayawada,Electronics and Communication,7215,13345,13345,14542,19932,43286,55646,76.6,5.1,13.6
+VR Siddhartha Engineering College,Vijayawada,Electrical and Electronics,10241,15982,15982,18235,21513,51311,48028,75.0,4.8,10.5
+VR Siddhartha Engineering College,Vijayawada,Mechanical Engineering,15682,28975,28975,31747,49058,95696,130126,72.4,5.6,21.5
+VR Siddhartha Engineering College,Vijayawada,Civil Engineering,40928,51369,51369,58666,70988,140000,140000,69.7,4.5,18.0
+RVR & JC College of Engineering,Guntur,Computer Science,9230,11480,11480,12352,18065,37941,48417,84.2,5.7,22.6
+RVR & JC College of Engineering,Guntur,Artificial Intelligence,8670,18950,18950,20667,33274,62926,78292,75.9,6.0,22.8
+RVR & JC College of Engineering,Guntur,Data Science,2850,6324,6324,7239,8428,16505,26259,72.0,5.5,25.8
+RVR & JC College of Engineering,Guntur,Electronics and Communication,17968,31623,31623,34998,41185,83550,132706,57.3,3.6,17.3
+RVR & JC College of Engineering,Guntur,Electrical and Electronics,44951,56641,56641,59567,82763,140000,140000,56.6,3.5,17.5
+RVR & JC College of Engineering,Guntur,Mechanical Engineering,15060,24268,24268,27559,42772,66775,77634,78.4,4.7,11.7
+RVR & JC College of Engineering,Guntur,Civil Engineering,9907,22681,22681,24566,31682,62194,87593,77.6,5.0,23.7
+"Vignan's Foundation for Science, Technology & Research",Guntur,Computer Science,1792,5397,5397,5687,9705,18370,23361,93.7,10.4,31.0
+"Vignan's Foundation for Science, Technology & Research",Guntur,Artificial Intelligence,2188,14811,14811,16396,20984,46856,51594,99.0,9.6,20.4
+"Vignan's Foundation for Science, Technology & Research",Guntur,Data Science,2936,8164,8164,9069,10809,22786,33294,85.7,7.6,33.2
+"Vignan's Foundation for Science, Technology & Research",Guntur,Electronics and Communication,4900,8711,8711,9316,15230,22853,37111,82.5,7.3,22.3
+"Vignan's Foundation for Science, Technology & Research",Guntur,Electrical and Electronics,10983,17417,17417,18774,27459,48598,66088,83.0,6.4,27.0
+"Vignan's Foundation for Science, Technology & Research",Guntur,Mechanical Engineering,9121,19569,19569,20846,32840,51295,85379,83.3,7.5,22.8
+"Vignan's Foundation for Science, Technology & Research",Guntur,Civil Engineering,10748,13610,13610,15026,23097,42439,50833,77.1,9.0,26.9
+VIT-AP University,Amaravati,Computer Science,9074,12623,12623,14358,18089,42706,41141,76.9,7.0,15.7
+VIT-AP University,Amaravati,Artificial Intelligence,3167,17431,17431,19991,23285,52446,67448,85.8,7.4,29.6
+VIT-AP University,Amaravati,Data Science,13564,24028,24028,26466,41476,66638,107056,56.4,3.2,8.6
+VIT-AP University,Amaravati,Electronics and Communication,6306,9184,9184,10295,12894,27964,35710,72.4,6.1,17.3
+VIT-AP University,Amaravati,Electrical and Electronics,11654,18544,18544,20453,28734,51894,57079,75.2,4.0,8.5
+VIT-AP University,Amaravati,Mechanical Engineering,31054,37003,37003,42549,49187,110090,122293,56.5,4.3,8.8
+VIT-AP University,Amaravati,Civil Engineering,11694,22513,22513,24207,30471,60691,68839,78.1,5.3,10.7
+SRM University AP,Amaravati,Computer Science,3704,5916,5916,6604,9646,17477,25817,85.9,7.2,20.3
+SRM University AP,Amaravati,Artificial Intelligence,2932,13748,13748,14934,18270,40788,48071,92.3,8.4,23.0
+SRM University AP,Amaravati,Data Science,3915,18054,18054,20583,29922,56644,66878,72.7,4.6,16.8
+SRM University AP,Amaravati,Electronics and Communication,21617,29454,29454,33316,47584,76783,88369,69.8,4.0,10.4
+SRM University AP,Amaravati,Electrical and Electronics,11098,18250,18250,20028,27556,61878,77615,74.5,4.5,18.5
+SRM University AP,Amaravati,Mechanical Engineering,8891,20291,20291,21704,26654,67580,80089,79.4,5.3,17.4
+SRM University AP,Amaravati,Civil Engineering,43549,47916,47916,54779,63686,140000,140000,64.0,3.2,11.5
+SVU College of Engineering,Tirupati,Computer Science,703,2716,2716,2879,4549,7091,8972,99.0,9.8,30.7
+SVU College of Engineering,Tirupati,Artificial Intelligence,687,2149,2149,2448,2921,6688,8100,99.0,11.4,24.3
+SVU College of Engineering,Tirupati,Data Science,958,3230,3230,3643,5215,8844,11504,81.8,7.7,33.4
+SVU College of Engineering,Tirupati,Electronics and Communication,1926,3653,3653,3877,5364,9139,12151,81.9,8.5,25.3
+SVU College of Engineering,Tirupati,Electrical and Electronics,3428,4618,4618,5057,7302,13164,16446,84.7,8.4,34.7
+SVU College of Engineering,Tirupati,Mechanical Engineering,4354,5609,5609,5932,9877,16272,24253,79.5,7.7,30.1
+SVU College of Engineering,Tirupati,Civil Engineering,3021,5349,5349,5668,7125,15945,18814,85.8,7.0,20.0
+Sri Padmavati Mahila Visvavidyalayam,Tirupati,Computer Science,986,2060,2060,2310,3096,5429,8815,96.5,8.9,20.4
+Sri Padmavati Mahila Visvavidyalayam,Tirupati,Artificial Intelligence,1409,3675,3675,4003,5039,12337,11210,98.7,10.9,37.9
+Sri Padmavati Mahila Visvavidyalayam,Tirupati,Data Science,1341,3839,3839,4393,6282,11903,11692,76.6,7.8,16.7
+Sri Padmavati Mahila Visvavidyalayam,Tirupati,Electronics and Communication,2436,5068,5068,5732,7808,15972,17735,81.5,8.1,17.9
+Sri Padmavati Mahila Visvavidyalayam,Tirupati,Electrical and Electronics,2848,5308,5308,5930,8365,18033,22593,82.6,9.0,33.9
+Sri Padmavati Mahila Visvavidyalayam,Tirupati,Mechanical Engineering,5734,6932,6932,7769,10321,21221,21508,84.6,8.0,30.0
+Sri Padmavati Mahila Visvavidyalayam,Tirupati,Civil Engineering,2155,4064,4064,4358,7106,10878,13211,82.7,6.5,21.1
+Sree Vidyanikethan Engineering College,Tirupati,Computer Science,8703,15741,15741,17219,26547,54011,65081,77.6,6.7,26.5
+Sree Vidyanikethan Engineering College,Tirupati,Artificial Intelligence,6305,9375,9375,10127,15811,29756,34707,84.1,6.3,22.0
+Sree Vidyanikethan Engineering College,Tirupati,Data Science,4243,13921,13921,15641,23707,41485,61527,72.1,6.2,22.1
+Sree Vidyanikethan Engineering College,Tirupati,Electronics and Communication,4394,9674,9674,10382,15883,26212,33209,76.8,4.3,17.6
+Sree Vidyanikethan Engineering College,Tirupati,Electrical and Electronics,12830,20475,20475,23115,31831,71144,63821,74.3,4.5,16.4
+Sree Vidyanikethan Engineering College,Tirupati,Mechanical Engineering,29517,43513,43513,45881,75148,117104,140000,55.2,4.1,15.3
+Sree Vidyanikethan Engineering College,Tirupati,Civil Engineering,9334,21668,21668,24906,38308,56934,96806,79.7,5.7,22.9
+Madanapalle Institute of Technology and Science,Madanapalle,Computer Science,3433,14003,14003,15760,19043,45546,44877,92.7,9.0,27.6
+Madanapalle Institute of Technology and Science,Madanapalle,Artificial Intelligence,6077,14670,14670,15432,21417,44264,55170,72.8,6.3,28.5
+Madanapalle Institute of Technology and Science,Madanapalle,Data Science,4257,18890,18890,20385,32814,59436,77657,70.7,6.4,28.4
+Madanapalle Institute of Technology and Science,Madanapalle,Electronics and Communication,11496,20799,20799,23830,33107,54727,70198,63.3,4.2,15.3
+Madanapalle Institute of Technology and Science,Madanapalle,Electrical and Electronics,30037,38600,38600,42301,55389,119595,140000,60.1,4.3,18.1
+Madanapalle Institute of Technology and Science,Madanapalle,Mechanical Engineering,40292,51495,51495,54483,70660,133743,140000,63.7,4.3,9.8
+Madanapalle Institute of Technology and Science,Madanapalle,Civil Engineering,20454,35420,35420,40063,51579,109648,119813,66.3,3.3,8.0
+JNTUA - Jawaharlal Nehru Technological University,Anantapur,Computer Science,1101,2294,2294,2456,3931,5864,10089,91.7,11.1,39.2
+JNTUA - Jawaharlal Nehru Technological University,Anantapur,Artificial Intelligence,1082,3340,3340,3682,5478,9058,14986,97.4,8.9,20.4
+JNTUA - Jawaharlal Nehru Technological University,Anantapur,Data Science,2231,4620,4620,4894,8019,15213,16081,77.5,6.1,21.7
+JNTUA - Jawaharlal Nehru Technological University,Anantapur,Electronics and Communication,1261,3421,3421,3636,6031,9328,13175,84.2,7.2,21.5
+JNTUA - Jawaharlal Nehru Technological University,Anantapur,Electrical and Electronics,2928,5464,5464,6058,7588,16964,23364,85.7,7.1,22.9
+JNTUA - Jawaharlal Nehru Technological University,Anantapur,Mechanical Engineering,3936,6333,6333,6933,8973,16288,20611,75.2,8.7,27.3
+JNTUA - Jawaharlal Nehru Technological University,Anantapur,Civil Engineering,2340,5144,5144,5785,7867,13511,21780,81.8,7.9,32.4
+G Pulla Reddy Engineering College,Kurnool,Computer Science,3841,8075,8075,9204,12277,21902,33397,91.5,8.9,43.7
+G Pulla Reddy Engineering College,Kurnool,Artificial Intelligence,6775,16966,16966,18841,26075,54766,66662,77.6,6.5,25.9
+G Pulla Reddy Engineering College,Kurnool,Data Science,8991,14213,14213,15430,24195,38541,46625,61.1,4.3,11.8
+G Pulla Reddy Engineering College,Kurnool,Electronics and Communication,17059,23052,23052,24312,30186,73175,102278,56.4,4.0,15.6
+G Pulla Reddy Engineering College,Kurnool,Electrical and Electronics,9317,18040,18040,19673,26264,46206,56265,72.7,4.1,15.9
+G Pulla Reddy Engineering College,Kurnool,Mechanical Engineering,13911,25910,25910,27982,44732,77181,105666,78.1,5.0,24.5
+G Pulla Reddy Engineering College,Kurnool,Civil Engineering,8967,15845,15845,16945,24870,49231,48411,75.3,5.3,13.2
+KSRM College of Engineering,Kadapa,Computer Science,3529,9006,9006,9724,13781,23697,36722,85.8,7.4,28.3
+KSRM College of Engineering,Kadapa,Artificial Intelligence,3385,11938,11938,12565,18073,33139,46738,88.2,8.5,34.1
+KSRM College of Engineering,Kadapa,Data Science,13189,26043,26043,27679,41209,84506,110784,63.3,4.1,12.8
+KSRM College of Engineering,Kadapa,Electronics and Communication,19180,28679,28679,32031,39482,76092,89971,69.1,3.3,13.0
+KSRM College of Engineering,Kadapa,Electrical and Electronics,46296,52587,52587,59241,83098,140000,140000,67.0,4.0,9.2
+KSRM College of Engineering,Kadapa,Mechanical Engineering,28245,34701,34701,38600,61176,97254,106664,58.3,4.2,12.3
+KSRM College of Engineering,Kadapa,Civil Engineering,10908,23262,23262,24585,32295,70937,97067,74.1,5.6,18.1
+Rajeev Gandhi Memorial College of Engineering and Technology,Nandyal,Computer Science,8378,17607,17607,19685,29943,55374,60691,73.6,6.2,20.5
+Rajeev Gandhi Memorial College of Engineering and Technology,Nandyal,Artificial Intelligence,9662,23595,23595,26279,32265,78987,105858,80.9,6.9,29.4
+Rajeev Gandhi Memorial College of Engineering and Technology,Nandyal,Data Science,5704,11536,11536,12714,20431,38284,47117,79.3,4.3,13.0
+Rajeev Gandhi Memorial College of Engineering and Technology,Nandyal,Electronics and Communication,13543,28175,28175,30596,43679,86921,112235,60.3,3.2,10.2
+Rajeev Gandhi Memorial College of Engineering and Technology,Nandyal,Electrical and Electronics,9163,18676,18676,20641,31633,61123,57192,76.3,4.7,21.2
+Rajeev Gandhi Memorial College of Engineering and Technology,Nandyal,Mechanical Engineering,25890,32302,32302,34581,49027,109628,140000,61.1,4.2,16.1
+Rajeev Gandhi Memorial College of Engineering and Technology,Nandyal,Civil Engineering,32640,35801,35801,39104,57276,114092,140000,55.5,4.1,17.1
+Narayana Engineering College,Nellore,Computer Science,2133,16052,16052,17981,24875,52882,62096,91.0,8.7,20.6
+Narayana Engineering College,Nellore,Artificial Intelligence,2963,10320,10320,11303,14449,36074,44511,90.8,7.2,15.6
+Narayana Engineering College,Nellore,Data Science,13499,27601,27601,29341,42020,82040,119162,57.2,3.3,15.4
+Narayana Engineering College,Nellore,Electronics and Communication,6330,13881,13881,15462,22070,39933,49477,77.8,4.1,15.2
+Narayana Engineering College,Nellore,Electrical and Electronics,28995,39681,39681,44042,64023,118306,120011,61.2,3.3,15.1
+Narayana Engineering College,Nellore,Mechanical Engineering,42598,54527,54527,62003,76742,140000,140000,56.5,3.4,12.4
+Narayana Engineering College,Nellore,Civil Engineering,21280,33348,33348,37168,56186,99616,140000,68.7,3.9,16.3
+Prakasam Engineering College,Ongole,Computer Science,7459,14861,14861,16191,23342,38226,63984,82.7,6.5,22.5
+Prakasam Engineering College,Ongole,Artificial Intelligence,11371,19490,19490,22257,32687,54468,71461,76.4,5.6,21.2
+Prakasam Engineering College,Ongole,Data Science,8843,18450,18450,19896,26298,48648,70868,62.5,4.0,10.0
+Prakasam Engineering College,Ongole,Electronics and Communication,3903,18417,18417,20719,24325,52968,56746,71.8,4.9,14.6
+Prakasam Engineering College,Ongole,Electrical and Electronics,14170,22925,22925,25051,39375,72684,83050,78.5,4.8,12.7
+Prakasam Engineering College,Ongole,Mechanical Engineering,23751,31223,31223,35045,51100,95942,105598,66.6,3.6,11.0
+Prakasam Engineering College,Ongole,Civil Engineering,12320,22472,22472,25084,39290,75981,99887,71.7,4.5,19.9
+JNTUGV - Jawaharlal Nehru Technological University,Vizianagaram,Computer Science,1056,3203,3203,3533,5635,10896,12881,96.4,9.6,21.9
+JNTUGV - Jawaharlal Nehru Technological University,Vizianagaram,Artificial Intelligence,1120,3674,3674,4035,5573,10334,11527,99.0,10.8,28.9
+JNTUGV - Jawaharlal Nehru Technological University,Vizianagaram,Data Science,1675,2928,2928,3164,4089,9125,12319,77.1,7.3,17.4
+JNTUGV - Jawaharlal Nehru Technological University,Vizianagaram,Electronics and Communication,1663,4649,4649,5247,7547,15074,15516,77.3,7.3,34.1
+JNTUGV - Jawaharlal Nehru Technological University,Vizianagaram,Electrical and Electronics,6193,8719,8719,9278,12081,24914,34670,82.0,6.5,20.5
+JNTUGV - Jawaharlal Nehru Technological University,Vizianagaram,Mechanical Engineering,5097,7157,7157,7942,9780,22487,22244,81.8,7.4,31.7
+JNTUGV - Jawaharlal Nehru Technological University,Vizianagaram,Civil Engineering,3284,5724,5724,6475,9951,18997,20798,84.7,7.4,16.2
+MVGR College of Engineering,Vizianagaram,Computer Science,2769,15821,15821,17091,23609,48884,70358,87.5,7.8,18.7
+MVGR College of Engineering,Vizianagaram,Artificial Intelligence,5444,12179,12179,13629,17983,39837,40279,82.3,6.2,18.2
+MVGR College of Engineering,Vizianagaram,Data Science,4754,15649,15649,17211,27679,43042,64868,73.8,5.3,16.3
+MVGR College of Engineering,Vizianagaram,Electronics and Communication,5585,12306,12306,13311,21555,40507,40119,70.5,6.1,27.7
+MVGR College of Engineering,Vizianagaram,Electrical and Electronics,22895,37616,37616,42292,58029,130774,135718,56.5,4.2,15.8
+MVGR College of Engineering,Vizianagaram,Mechanical Engineering,13150,26217,26217,27702,43873,77206,85887,72.1,5.2,13.1
+MVGR College of Engineering,Vizianagaram,Civil Engineering,14927,23394,23394,26412,31641,67454,104230,78.5,4.4,18.4
+GMR Institute of Technology,Rajam,Computer Science,6563,17738,17738,19232,31221,50219,60928,79.3,6.3,16.6
+GMR Institute of Technology,Rajam,Artificial Intelligence,5463,10610,10610,11950,14058,35952,45536,84.0,6.5,22.5
+GMR Institute of Technology,Rajam,Data Science,8290,17696,17696,20166,29858,53170,70238,56.6,4.4,19.2
+GMR Institute of Technology,Rajam,Electronics and Communication,7427,22324,22324,24815,31757,57766,84655,72.8,4.7,17.2
+GMR Institute of Technology,Rajam,Electrical and Electronics,43732,47568,47568,50100,76655,121047,140000,59.2,4.3,21.5
+GMR Institute of Technology,Rajam,Mechanical Engineering,30191,43879,43879,49199,62680,138186,140000,67.0,4.4,14.9
+GMR Institute of Technology,Rajam,Civil Engineering,37160,42042,42042,47490,55027,112688,140000,68.9,4.0,19.7
+JNTUH College of Engineering,Hyderabad,Computer Science,1233,3600,3600,4098,5886,9796,13162,97.1,11.0,25.5
+JNTUH College of Engineering,Hyderabad,Artificial Intelligence,1022,3011,3011,3353,4710,9372,10379,90.3,11.4,41.5
+JNTUH College of Engineering,Hyderabad,Data Science,1177,2925,2925,3095,4881,8416,10411,81.5,8.2,19.3
+JNTUH College of Engineering,Hyderabad,Electronics and Communication,2935,4484,4484,4749,7091,15296,15509,78.3,9.0,27.7
+JNTUH College of Engineering,Hyderabad,Electrical and Electronics,4170,6338,6338,7028,9613,17053,25205,84.0,8.3,35.1
+JNTUH College of Engineering,Hyderabad,Mechanical Engineering,4217,6673,6673,7422,9657,19569,29743,85.8,7.9,29.6
+JNTUH College of Engineering,Hyderabad,Civil Engineering,5415,7658,7658,8196,13322,26558,34371,79.3,8.6,21.9
+Osmania University College of Engineering,Hyderabad,Computer Science,790,1796,1796,2051,3186,5383,7765,94.3,8.6,24.2
+Osmania University College of Engineering,Hyderabad,Artificial Intelligence,1004,3384,3384,3556,5922,10676,14764,96.6,10.3,36.4
+Osmania University College of Engineering,Hyderabad,Data Science,813,2058,2058,2340,3198,6909,8844,80.3,6.9,19.7
+Osmania University College of Engineering,Hyderabad,Electronics and Communication,1060,2234,2234,2418,3043,7359,8703,79.9,6.5,15.9
+Osmania University College of Engineering,Hyderabad,Electrical and Electronics,3453,5743,5743,6207,9924,18438,22993,81.9,8.4,19.5
+Osmania University College of Engineering,Hyderabad,Mechanical Engineering,2184,4196,4196,4430,6158,12558,15043,77.9,7.1,16.4
+Osmania University College of Engineering,Hyderabad,Civil Engineering,2222,3776,3776,3969,6368,10619,15303,80.9,6.8,33.4
+CBIT - Chaitanya Bharathi Institute of Technology,Hyderabad,Computer Science,8302,20721,20721,22097,31123,60383,83912,71.5,6.3,26.9
+CBIT - Chaitanya Bharathi Institute of Technology,Hyderabad,Artificial Intelligence,3707,8854,8854,9781,15636,23031,29765,88.7,6.8,30.9
+CBIT - Chaitanya Bharathi Institute of Technology,Hyderabad,Data Science,11345,14641,14641,15496,20902,41526,50181,60.7,4.4,14.2
+CBIT - Chaitanya Bharathi Institute of Technology,Hyderabad,Electronics and Communication,24038,28322,28322,30395,47714,74503,113729,67.8,3.6,11.8
+CBIT - Chaitanya Bharathi Institute of Technology,Hyderabad,Electrical and Electronics,8135,19397,19397,20963,29934,51192,82771,75.8,5.1,12.5
+CBIT - Chaitanya Bharathi Institute of Technology,Hyderabad,Mechanical Engineering,8572,14209,14209,15178,19214,43284,63313,71.7,6.3,12.8
+CBIT - Chaitanya Bharathi Institute of Technology,Hyderabad,Civil Engineering,44086,46301,46301,52632,71179,137584,140000,66.3,3.5,14.4
+SR Engineering College,Warangal,Computer Science,3548,14220,14220,14996,18709,44546,53584,91.2,7.3,20.2
+SR Engineering College,Warangal,Artificial Intelligence,10317,13641,13641,15039,20478,40007,45634,74.0,6.2,13.6
+SR Engineering College,Warangal,Data Science,15322,18736,18736,20270,28723,59640,59042,65.1,4.1,18.7
+SR Engineering College,Warangal,Electronics and Communication,23994,35691,35691,39197,49119,97616,140000,64.8,4.3,9.9
+SR Engineering College,Warangal,Electrical and Electronics,29168,34613,34613,37807,55584,90549,105064,67.4,4.0,10.2
+SR Engineering College,Warangal,Mechanical Engineering,9112,15488,15488,17624,26516,47139,47434,78.1,5.7,24.2
+SR Engineering College,Warangal,Civil Engineering,12856,26198,26198,27984,46897,71306,81926,74.9,4.9,18.8
+Jyothishmathi Institute of Technology and Science,Karimnagar,Computer Science,8237,17830,17830,20412,30713,47963,77546,79.7,6.4,32.1
+Jyothishmathi Institute of Technology and Science,Karimnagar,Artificial Intelligence,2885,16775,16775,18889,27709,53541,70430,92.9,7.1,34.1
+Jyothishmathi Institute of Technology and Science,Karimnagar,Data Science,13510,20975,20975,22403,33498,67711,75794,61.6,3.5,11.1
+Jyothishmathi Institute of Technology and Science,Karimnagar,Electronics and Communication,21125,28317,28317,30479,46733,93669,87816,56.5,3.5,7.5
+Jyothishmathi Institute of Technology and Science,Karimnagar,Electrical and Electronics,11760,15399,15399,17277,22233,49784,64274,73.1,4.2,10.3
+Jyothishmathi Institute of Technology and Science,Karimnagar,Mechanical Engineering,11580,16708,16708,19169,24778,46887,68883,75.0,5.7,21.8
+Jyothishmathi Institute of Technology and Science,Karimnagar,Civil Engineering,38374,45715,45715,51151,75102,123667,140000,60.8,4.1,15.3

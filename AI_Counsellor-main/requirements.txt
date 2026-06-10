@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+nltk
+flask
+mysql-connector-python
+pickle-mixin
+matplotlib
+seaborn
+Flask-SQLAlchemy
+Flask-Login
+Werkzeug

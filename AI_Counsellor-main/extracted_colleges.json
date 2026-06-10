@@ -1,0 +1,397 @@
+[
+    {
+        "name": "Jayamukhi Institute of Technological Sciences",
+        "location": "warangal",
+        "type": "Tier3"
+    },
+    {
+        "name": "VNR Vignana Jyothi Institute of Engineering and Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Mahatma Gandhi Institute of Technology",
+        "location": "Rangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "Ellenki College of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Rajiv Gandhi University of Knowledge Technologies",
+        "location": "Nirmal",
+        "type": "University"
+    },
+    {
+        "name": "Vignana Bharathi Institute of Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Private"
+    },
+    {
+        "name": "Geethanjali College of Engineering and Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Vignan Institute of management and technology For Women",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Samskruti college of Engineering and Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Princeton Institute of engineering and technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Vignana Bharathi Institute of technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Private"
+    },
+    {
+        "name": "Nalla Malla Reddy Engineering College",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Megha Institute of Engineering and Technology for Women",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Indian Institute of Technology",
+        "location": "Sangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "International Institute of Information Technology",
+        "location": "Ranga Reddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Jawaharlal Nehru Technological University",
+        "location": "Medchal\u2013Malkajgiri",
+        "type": "University"
+    },
+    {
+        "name": "National Institute of Technology",
+        "location": "Warangal(Urban)",
+        "type": "Private"
+    },
+    {
+        "name": "Kakatiya University",
+        "location": "Warangal(Urban)",
+        "type": "University"
+    },
+    {
+        "name": "Osmania University",
+        "location": "Hyderabad",
+        "type": "University"
+    },
+    {
+        "name": "DVR College of Engineering and Technology",
+        "location": "Sangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Kakatiya Institute of Technology and Science",
+        "location": "Warangal(Urban)",
+        "type": "Private"
+    },
+    {
+        "name": "Gandhi Institute of Technology and Management",
+        "location": "Sangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "MNR College of Engineering and Technology",
+        "location": "Sangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Chaitanya Bharathi Institute of Technology",
+        "location": "Rangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "MLR Institute of Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Private"
+    },
+    {
+        "name": "Sridevi Women's Engineering College",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Vasavi College of Engineering",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Bandari Srinivas Institute of Technology",
+        "location": "Rangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "KG Reddy Engineering College",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Vardhaman College of Engineering",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "School of Engineering Sciences and Technology, UoH",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Maturi Venkata Subba Rao Engineering College",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Aurora's Technological and Research Institute",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Tammannagari Ramakrishna Reddy College of Engineering",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Bhoj Reddy Engineering College for Women",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Deccan College of Engineering and Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "G. Narayanamma Institute of Technology and Science",
+        "location": "Hyderabad",
+        "type": "Private"
+    },
+    {
+        "name": "Islamia College of Engineering and Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Keshav Memorial Institute of Technology",
+        "location": "Hyderabad",
+        "type": "Private"
+    },
+    {
+        "name": "Methodist College of Engineering and Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Shadan Women's College of Engineering and Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Stanley College of Engineering and Technology for Women",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Sri Indu College of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Sri Datta College of Engineering",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Bharath Institute of Science and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Guru Nanak Institute of Technology",
+        "location": "Rangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "SCIENT Institute of Technology",
+        "location": "Rangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "Teegala Krishna Reddy Engineering College",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "TKR College of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Mahaveer Institute of Science and Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Vaagdevi Engineering College",
+        "location": "Warangal-Rural",
+        "type": "Tier3"
+    },
+    {
+        "name": "Vaagdevi College of Engineering",
+        "location": "Warangal-Rural",
+        "type": "Tier3"
+    },
+    {
+        "name": "Sumathi Reddy Institute of Technology for Women",
+        "location": "Warangal",
+        "type": "Private"
+    },
+    {
+        "name": "AAR Mahaveer Engineering College",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Muffakam Jha College of Engineering and Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Princeton College of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Shadan College of Engineering & Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Matrusri Engineering College",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "CVR College of Engineering",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Nawab Shah Alam Khan College of Engineering and Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "Sreyas Institute Of Engineering & Technology",
+        "location": "Hyderabad",
+        "type": "Tier3"
+    },
+    {
+        "name": "JNTUH College of Engineering Sultanpur",
+        "location": "Sangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Vidya Jyothi Institute of Science and Technology",
+        "location": "Rangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "Abhinav Hi-Tech College of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Joginpally B R Engineering College",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "JB Institute of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Siddhartha Institute of Technology and Sciences",
+        "location": "Rangareddy",
+        "type": "Private"
+    },
+    {
+        "name": "Lords Institute of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "AVN College of Engineering",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Visvesvaraya College of Engineering and Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Jagruti Institute of Engineering & Technology",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Gokraju Ranjaraju Institute of Engineering and Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "St. Martins Engineering College",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Malla Reddy Engineering College",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Hyderabad Institute of Technology and Management",
+        "location": "Medchal-Malkajgiri",
+        "type": "Private"
+    },
+    {
+        "name": "CMR Institute Of Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "CMR College Of Engineering & Technology",
+        "location": "Medchal-Malkajgiri",
+        "type": "Tier3"
+    },
+    {
+        "name": "Maheshwara College of Engineering",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    },
+    {
+        "name": "Sphoorthy Engineering College",
+        "location": "Rangareddy",
+        "type": "Tier3"
+    }
+]
